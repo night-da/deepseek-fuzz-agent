@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DeepSeek FuzzAgent</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23FAF9F5'/%3E%3Crect x='7' y='7' width='18' height='18' rx='4' fill='%23D97757'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-name">DeepSeek FuzzAgent</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#architecture" data-i18n="nav_arch">架构闭环</a>
+        <a href="#benchmark" data-i18n="nav_bench">全景对比</a>
+        <a href="#trajectory" data-i18n="nav_traj">轨迹回放</a>
+        <a href="#bugs" data-i18n="nav_bugs">盲测缺陷</a>
+        <a href="#artifacts" data-i18n="nav_art">代码与语料</a>
+      </nav>
+      <div class="topbar-actions">
+        <a class="github-link" href="https://github.com/night-da/deepseek-fuzz-agent" target="_blank" rel="noopener noreferrer" aria-label="GitHub Repository">
+          <svg width="15" height="15" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+            <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/>
+          </svg>
+          <span>GitHub</span>
+        </a>
+        <div class="lang-switch" data-active="zh" role="group" aria-label="Language switch">
+          <span class="lang-slider" aria-hidden="true"></span>
+          <button type="button" class="lang-btn active" data-lang="zh" aria-pressed="true">中文</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-eyebrow" data-i18n="hero_eyebrow">覆盖率引导模糊测试 · 交互式实验演示</div>
+        <h1 class="hero-title" data-i18n="hero_title">面向 C 语言归档库的自主模糊测试 Agent</h1>
+        <p class="hero-lead" data-i18n="hero_lead">
+          基于 DeepSeek Function Calling 构建显式五阶段反馈闭环，对未修改的 <code>libarchive 3.8.11</code> 开展同预算（20,000 次 / seed=17）自动化测试，通过五组对照消融（含 One-Shot k=5 与去种子合成单因素消融）及 6 缺陷 Magma 盲测全面评估其覆盖与检出边界。
+        </p>
+        <div class="hero-meta">
+          <span class="meta-pill"><strong>Target</strong> libarchive 3.8.11 · archive_read + tar</span>
+          <span class="meta-pill"><strong>Model</strong> deepseek-chat (Function Calling)</span>
+          <span class="meta-pill"><strong>Setup</strong> 20k runs · seed=17 · Clang 18 / ASan / llvm-cov</span>
+        </div>
+
+        <div class="kpi-grid" id="kpi-grid"></div>
+      </div>
+    </section>
+
+    <!-- 01 Architecture -->
+    <section class="section" id="architecture">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">01 / ARCHITECTURE</div>
+          <h2 class="section-title" data-i18n="arch_title">五阶段自主测试闭环与复用边界</h2>
+          <p class="section-desc" data-i18n="arch_desc">点击下方任意阶段节点，查看对应源码模块、工具接口、设计考量及 “复用 vs 自研” 边界。</p>
+        </div>
+
+        <div class="arch-layout">
+          <div class="arch-flow" id="arch-flow"></div>
+          <aside class="arch-detail card" id="arch-detail" aria-live="polite"></aside>
+        </div>
+
+        <div class="boundary-strip">
+          <div class="boundary-box">
+            <span class="boundary-badge reused" data-i18n="badge_reused">复用部分</span>
+            <p data-i18n="boundary_reused_text">DeepSeek Chat API（OpenAI 兼容接口）、官方 libarchive 3.8.11 源码与初始 CMake/LibFuzzer Harness、Clang/LLVM 18 工具链（LibFuzzer、ASan/LSan、llvm-cov）。</p>
+          </div>
+          <div class="boundary-box">
+            <span class="boundary-badge original" data-i18n="badge_original">本人工作</span>
+            <p data-i18n="boundary_original_text">零依赖 DeepSeek 客户端与 Token 熔断统计（agent/llm_client.py）、五阶段状态机与单轮读限护栏（agent/runner.py）、0.22s 增量链接与 ASan 解析（tools/fuzz_env.py）、llvm-cov 零覆盖块解析（tools/coverage_parser.py）、AST 白名单二进制种子沙箱（tools/seed_sandbox.py）、自动回滚与 6 缺陷 Magma 盲测框架（benchmarks/）。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 Benchmark Panorama -->
+    <section class="section section-tinted" id="benchmark">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">02 / BENCHMARK PANORAMA</div>
+          <h2 class="section-title" data-i18n="bench_title">五组同预算受控实验与单因素消融对比</h2>
+          <p class="section-desc" data-i18n="bench_desc">在完全相同的目标源码与 20,000 次执行预算下，对比基线 B0、无反馈消融（One-Shot）、基础闭环（v1）、去种子合成消融（v2 -Seed）与完整版（Agent v2）。</p>
+        </div>
+
+        <div class="segmented" id="metric-tabs" role="tablist"></div>
+
+        <div class="bench-grid">
+          <div class="card chart-card">
+            <div class="card-head">
+              <h3 id="main-chart-title"></h3>
+              <span class="card-note" id="main-chart-note"></span>
+            </div>
+            <div id="main-chart-svg" class="svg-host"></div>
+            <p class="insight-callout" data-i18n="bench_left_insight">
+              Pass@5 消融补充：对 One-Shot 独立补测 5 次（k=5），4/5 通过编译，Best@5 为 1,335 行（36.52%，有效均值 1,189.5 行），验证无反馈单次生成既脆弱又存在显著覆盖上限。
+            </p>
+          </div>
+
+          <div class="card chart-card">
+            <div class="card-head">
+              <h3 data-i18n="perfile_title">分文件覆盖剖析（API vs 格式层）</h3>
+              <span class="card-note" data-i18n="perfile_note">1,160 + 2,496 行</span>
+            </div>
+            <div id="perfile-chart-svg" class="svg-host"></div>
+            <p class="insight-callout" data-i18n="perfile_insight">
+              关键发现：v1 将 archive_read.c 提至 62.41% 但 tar.c 仅 20.59%；单因素消融 v2 (-Seed) 靠热点与回滚将 tar.c 拉升至 55.05%（+34.46 pp）；完整 Agent v2 叠加 Python 二进制种子后 tar.c 跃至 74.36%（55/56 函数），Token 反降 31%、耗时减半。
+            </p>
+          </div>
+        </div>
+
+        <div class="card table-card">
+          <div class="table-wrap">
+            <table class="data-table" id="summary-table"></table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 Trajectory Replay -->
+    <section class="section" id="trajectory">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">03 / TRAJECTORY REPLAY</div>
+          <h2 class="section-title" data-i18n="traj_title">逐轮执行轨迹交互回放</h2>
+          <p class="section-desc" data-i18n="traj_desc">切换不同实验组并逐步回放每轮的测试假设、工具调用、编译/ASan 自主自愈过程与覆盖率跃升曲线（点击曲线节点可直达该轮）。</p>
+        </div>
+
+        <div class="traj-controls">
+          <div class="segmented" id="traj-group-tabs" role="tablist"></div>
+          <div class="stepper-bar" id="stepper-bar">
+            <button type="button" class="btn-outline" id="btn-prev" data-i18n="btn_prev">上一轮</button>
+            <button type="button" class="btn-accent" id="btn-play" data-i18n="btn_play">自动播放</button>
+            <button type="button" class="btn-outline" id="btn-next" data-i18n="btn_next">下一轮</button>
+          </div>
+        </div>
+
+        <div id="traj-content"></div>
+      </div>
+    </section>
+
+    <!-- 04 Magma Blind Bugs -->
+    <section class="section section-tinted" id="bugs">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">04 / BLIND DEFECT VALIDATION</div>
+          <h2 class="section-title" data-i18n="bugs_title">Magma 风格 6 缺陷离线盲测矩阵</h2>
+          <p class="section-desc" data-i18n="bugs_desc">所有 Agent 均在未修改的官方源码上迭代；实验结束后，在独立注入 6 个分层探针缺陷的评测构建上同预算盲测。点击任意行查看触发详情。</p>
+        </div>
+
+        <div class="bugs-layout">
+          <div class="card table-card">
+            <div class="table-wrap">
+              <table class="data-table bug-matrix-table" id="bug-matrix-table"></table>
+            </div>
+          </div>
+          <div class="bugs-bottom-grid">
+            <aside class="card bug-inspector" id="bug-inspector" aria-live="polite"></aside>
+            <div class="limitation-banner">
+              <div class="limitation-label" data-i18n="limit_label">真实局限案例 · 高覆盖 ≠ 100% 缺陷发现</div>
+              <p data-i18n="limit_text">
+                Agent v2 在 20,000 次预算下实现了 97.30% 函数覆盖（108/111）并命中了全部 Tier-2 API 缺陷与 Tier-3 深层 PAX/GNU/Base-256 缺陷（5/6），但仍漏检了 Tier-1 的 BUG-01（无末尾斜杠的传统 USTAR 155B prefix 拼接路径）：原因在于其 Python 种子合成器优先使用现代 PAX/GNU 长路径扩展，未专门覆盖旧版 USTAR prefix 切分边界。
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 Artifacts & Code Explorer -->
+    <section class="section" id="artifacts">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">05 / ARTIFACTS &amp; CODE EXPLORER</div>
+          <h2 class="section-title" data-i18n="art_title">生成驱动源码、字典与 75 种子语料浏览器</h2>
+          <p class="section-desc" data-i18n="art_desc">直接查阅各实验组最终产出的 C 驱动源码（B0 30 行 → v1 209 行 → v2 (-Seed) 218 行 → v2 401 行）、56 项字典与 Agent v2 自主合成的 75 个二进制 TAR 种子。</p>
+        </div>
+
+        <div class="artifact-toolbar">
+          <div class="segmented" id="artifact-tabs" role="tablist"></div>
+          <button type="button" class="btn-outline" id="btn-copy-code" data-i18n="btn_copy">复制代码</button>
+        </div>
+
+        <div class="card artifact-panel" id="artifact-panel"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-title">DeepSeek FuzzAgent · libarchive 3.8.11</div>
+        <p class="footer-sub" data-i18n="footer_sub">全部实验数据由 scripts/export_demo_data.py 从真实运行日志自动导出，支持 GitHub Pages 与本地离线浏览。</p>
+      </div>
+      <div class="footer-cmd">
+        <button type="button" class="cmd-copy-btn" id="btn-copy-cmd" title="Click to copy command">
+          <code id="footer-cmd-text">python3 scripts/run_demo.py --mode offline-replay</code>
+          <span class="cmd-copy-badge" id="footer-cmd-badge" data-i18n="btn_copy_short">复制</span>
+        </button>
+      </div>
+    </div>
+    <div class="container">
+      <div class="footer-legal">
+        <span data-i18n="footer_copyright">© 2026 DeepSeek FuzzAgent Contributors · 基于 MIT License 开源发布</span>
+        <span class="footer-ver">v0.1.0 · MIT License</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
