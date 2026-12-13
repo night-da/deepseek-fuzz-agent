@@ -1,0 +1,251 @@
+[
+  {
+    "group": "b0",
+    "compile_ok": true,
+    "fuzz_ok": true,
+    "exit_code": 0,
+    "bugs_reached": 0,
+    "bugs_triggered": 0,
+    "reached_ids": [],
+    "triggered_ids": [],
+    "details": [
+      {
+        "id": "BUG-01",
+        "tier": "Tier-1 (Basic USTAR)",
+        "function": "header_ustar",
+        "reached": 0,
+        "triggered": 0
+      },
+      {
+        "id": "BUG-02",
+        "tier": "Tier-2 (Reader API)",
+        "function": "archive_read_format_tar_options",
+        "reached": 0,
+        "triggered": 0
+      },
+      {
+        "id": "BUG-03",
+        "tier": "Tier-2 (Reader API)",
+        "function": "archive_seek_data",
+        "reached": 0,
+        "triggered": 0
+      },
+      {
+        "id": "BUG-04",
+        "tier": "Tier-3 (Deep PAX Format)",
+        "function": "pax_attribute",
+        "reached": 0,
+        "triggered": 0
+      },
+      {
+        "id": "BUG-05",
+        "tier": "Tier-3 (Deep GNU Format)",
+        "function": "header_gnu_longname",
+        "reached": 0,
+        "triggered": 0
+      },
+      {
+        "id": "BUG-06",
+        "tier": "Tier-3 (Deep Base-256)",
+        "function": "tar_atol256",
+        "reached": 0,
+        "triggered": 0
+      }
+    ]
+  },
+  {
+    "group": "oneshot",
+    "compile_ok": false,
+    "fuzz_ok": false,
+    "bugs_reached": 0,
+    "bugs_triggered": 0,
+    "triggered_ids": [],
+    "details": [],
+    "error": "<WORKSPACE>/workspaces/ws_magma_bench/fuzz/driver.c:150:63: error: incompatible function pointer types passing 'la_int64_t (struct archive *, void *, la_int64_t, int)' (aka 'long (struct archive *, void *, long, int)') to parameter of type 'archive_switch_callback *' (aka 'int (*)(struct archive *, void *, void *)') [-Wincompatible-function-pointer-types]\n  150 |         if (cd.do_switch) archive_read_set_switch_callback(a, cb_seek);\n      |                                                               ^~~~~~~\n<WORKSPACE>/workspaces/ws_magma_bench/libarchive/libarchive/archive.h:543:30: note: passing argument to parameter here\n  543 |     archive_switch_callback *);\n      |                              ^\n1 error generated.\nninja: build stopped: subcommand failed.\n\n"
+  },
+  {
+    "group": "v1",
+    "compile_ok": true,
+    "fuzz_ok": true,
+    "exit_code": 0,
+    "bugs_reached": 1,
+    "bugs_triggered": 1,
+    "reached_ids": [
+      "BUG-02"
+    ],
+    "triggered_ids": [
+      "BUG-02"
+    ],
+    "details": [
+      {
+        "id": "BUG-01",
+        "tier": "Tier-1 (Basic USTAR)",
+        "function": "header_ustar",
+        "reached": 0,
+        "triggered": 0
+      },
+      {
+        "id": "BUG-02",
+        "tier": "Tier-2 (Reader API)",
+        "function": "archive_read_format_tar_options",
+        "reached": 17258,
+        "triggered": 17258
+      },
+      {
+        "id": "BUG-03",
+        "tier": "Tier-2 (Reader API)",
+        "function": "archive_seek_data",
+        "reached": 0,
+        "triggered": 0
+      },
+      {
+        "id": "BUG-04",
+        "tier": "Tier-3 (Deep PAX Format)",
+        "function": "pax_attribute",
+        "reached": 0,
+        "triggered": 0
+      },
+      {
+        "id": "BUG-05",
+        "tier": "Tier-3 (Deep GNU Format)",
+        "function": "header_gnu_longname",
+        "reached": 0,
+        "triggered": 0
+      },
+      {
+        "id": "BUG-06",
+        "tier": "Tier-3 (Deep Base-256)",
+        "function": "tar_atol256",
+        "reached": 0,
+        "triggered": 0
+      }
+    ]
+  },
+  {
+    "group": "v2_no_seedgen",
+    "compile_ok": true,
+    "fuzz_ok": true,
+    "exit_code": 0,
+    "bugs_reached": 3,
+    "bugs_triggered": 2,
+    "reached_ids": [
+      "BUG-02",
+      "BUG-03",
+      "BUG-04"
+    ],
+    "triggered_ids": [
+      "BUG-02",
+      "BUG-04"
+    ],
+    "details": [
+      {
+        "id": "BUG-01",
+        "tier": "Tier-1 (Basic USTAR)",
+        "function": "header_ustar",
+        "reached": 0,
+        "triggered": 0
+      },
+      {
+        "id": "BUG-02",
+        "tier": "Tier-2 (Reader API)",
+        "function": "archive_read_format_tar_options",
+        "reached": 8555,
+        "triggered": 8555
+      },
+      {
+        "id": "BUG-03",
+        "tier": "Tier-2 (Reader API)",
+        "function": "archive_seek_data",
+        "reached": 14125,
+        "triggered": 0
+      },
+      {
+        "id": "BUG-04",
+        "tier": "Tier-3 (Deep PAX Format)",
+        "function": "pax_attribute",
+        "reached": 81959,
+        "triggered": 74951
+      },
+      {
+        "id": "BUG-05",
+        "tier": "Tier-3 (Deep GNU Format)",
+        "function": "header_gnu_longname",
+        "reached": 0,
+        "triggered": 0
+      },
+      {
+        "id": "BUG-06",
+        "tier": "Tier-3 (Deep Base-256)",
+        "function": "tar_atol256",
+        "reached": 0,
+        "triggered": 0
+      }
+    ]
+  },
+  {
+    "group": "v2",
+    "compile_ok": true,
+    "fuzz_ok": true,
+    "exit_code": 0,
+    "bugs_reached": 5,
+    "bugs_triggered": 5,
+    "reached_ids": [
+      "BUG-02",
+      "BUG-03",
+      "BUG-04",
+      "BUG-05",
+      "BUG-06"
+    ],
+    "triggered_ids": [
+      "BUG-02",
+      "BUG-03",
+      "BUG-04",
+      "BUG-05",
+      "BUG-06"
+    ],
+    "details": [
+      {
+        "id": "BUG-01",
+        "tier": "Tier-1 (Basic USTAR)",
+        "function": "header_ustar",
+        "reached": 0,
+        "triggered": 0
+      },
+      {
+        "id": "BUG-02",
+        "tier": "Tier-2 (Reader API)",
+        "function": "archive_read_format_tar_options",
+        "reached": 22567,
+        "triggered": 22567
+      },
+      {
+        "id": "BUG-03",
+        "tier": "Tier-2 (Reader API)",
+        "function": "archive_seek_data",
+        "reached": 3358,
+        "triggered": 2236
+      },
+      {
+        "id": "BUG-04",
+        "tier": "Tier-3 (Deep PAX Format)",
+        "function": "pax_attribute",
+        "reached": 30769,
+        "triggered": 29007
+      },
+      {
+        "id": "BUG-05",
+        "tier": "Tier-3 (Deep GNU Format)",
+        "function": "header_gnu_longname",
+        "reached": 454,
+        "triggered": 141
+      },
+      {
+        "id": "BUG-06",
+        "tier": "Tier-3 (Deep Base-256)",
+        "function": "tar_atol256",
+        "reached": 576,
+        "triggered": 576
+      }
+    ]
+  }
+]

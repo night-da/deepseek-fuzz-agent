@@ -1,0 +1,186 @@
+{
+  "mode": "agent-v1",
+  "termination_reason": "max_llm_steps",
+  "fuzz_rounds_executed": 0,
+  "compile_attempts": 0,
+  "compile_successes": 0,
+  "sanitizer_failures": 0,
+  "hotspot_calls": 0,
+  "seed_gen_calls": 0,
+  "rollback_calls": 0,
+  "baseline_coverage": {
+    "total": {
+      "lines_covered": 1046,
+      "lines_total": 3656,
+      "line_pct": 28.61,
+      "funcs_covered": 52,
+      "funcs_total": 111,
+      "func_pct": 46.85,
+      "branches_covered": 394,
+      "branches_total": 1830,
+      "branch_pct": 21.53
+    },
+    "files": {
+      "archive_read.c": {
+        "lines_covered": 559,
+        "lines_total": 1160,
+        "line_pct": 48.19,
+        "funcs_covered": 32,
+        "funcs_total": 55,
+        "func_pct": 58.18,
+        "branches_covered": 177,
+        "branches_total": 486,
+        "branch_pct": 36.42
+      },
+      "archive_read_support_format_tar.c": {
+        "lines_covered": 487,
+        "lines_total": 2496,
+        "line_pct": 19.51,
+        "funcs_covered": 20,
+        "funcs_total": 56,
+        "func_pct": 35.71,
+        "branches_covered": 217,
+        "branches_total": 1344,
+        "branch_pct": 16.15
+      }
+    }
+  },
+  "best_coverage": {
+    "total": {
+      "lines_covered": 1046,
+      "lines_total": 3656,
+      "line_pct": 28.61,
+      "funcs_covered": 52,
+      "funcs_total": 111,
+      "func_pct": 46.85,
+      "branches_covered": 394,
+      "branches_total": 1830,
+      "branch_pct": 21.53
+    },
+    "files": {
+      "archive_read.c": {
+        "lines_covered": 559,
+        "lines_total": 1160,
+        "line_pct": 48.19,
+        "funcs_covered": 32,
+        "funcs_total": 55,
+        "func_pct": 58.18,
+        "branches_covered": 177,
+        "branches_total": 486,
+        "branch_pct": 36.42
+      },
+      "archive_read_support_format_tar.c": {
+        "lines_covered": 487,
+        "lines_total": 2496,
+        "line_pct": 19.51,
+        "funcs_covered": 20,
+        "funcs_total": 56,
+        "func_pct": 35.71,
+        "branches_covered": 217,
+        "branches_total": 1344,
+        "branch_pct": 16.15
+      }
+    }
+  },
+  "final_coverage": {
+    "total": {
+      "lines_covered": 0,
+      "lines_total": 3656,
+      "line_pct": 0,
+      "funcs_covered": 0,
+      "funcs_total": 111,
+      "func_pct": 0,
+      "branches_covered": 0,
+      "branches_total": 1830,
+      "branch_pct": 0
+    },
+    "files": {
+      "archive_read.c": {
+        "lines_covered": 0,
+        "lines_total": 1160,
+        "line_pct": 0,
+        "funcs_covered": 0,
+        "funcs_total": 55,
+        "func_pct": 0,
+        "branches_covered": 0,
+        "branches_total": 486,
+        "branch_pct": 0
+      },
+      "archive_read_support_format_tar.c": {
+        "lines_covered": 0,
+        "lines_total": 2496,
+        "line_pct": 0,
+        "funcs_covered": 0,
+        "funcs_total": 56,
+        "func_pct": 0,
+        "branches_covered": 0,
+        "branches_total": 1344,
+        "branch_pct": 0
+      }
+    }
+  },
+  "final_compile_ok": true,
+  "final_fuzz_ok": false,
+  "final_sanitizer": {
+    "has_error": true,
+    "kind": "fuzzer_error",
+    "origin": "target_or_driver",
+    "summary": "\nParseDictionaryFile: error in line 93\n\t\t\"\\n\""
+  },
+  "agent_summary": "",
+  "rounds": [
+    {
+      "round": 0,
+      "hypothesis": "Baseline B0",
+      "compile_ok": true,
+      "fuzz_ok": true,
+      "coverage": {
+        "total": {
+          "lines_covered": 1046,
+          "lines_total": 3656,
+          "line_pct": 28.61,
+          "funcs_covered": 52,
+          "funcs_total": 111,
+          "func_pct": 46.85,
+          "branches_covered": 394,
+          "branches_total": 1830,
+          "branch_pct": 21.53
+        },
+        "files": {
+          "archive_read.c": {
+            "lines_covered": 559,
+            "lines_total": 1160,
+            "line_pct": 48.19,
+            "funcs_covered": 32,
+            "funcs_total": 55,
+            "func_pct": 58.18,
+            "branches_covered": 177,
+            "branches_total": 486,
+            "branch_pct": 36.42
+          },
+          "archive_read_support_format_tar.c": {
+            "lines_covered": 487,
+            "lines_total": 2496,
+            "line_pct": 19.51,
+            "funcs_covered": 20,
+            "funcs_total": 56,
+            "func_pct": 35.71,
+            "branches_covered": 217,
+            "branches_total": 1344,
+            "branch_pct": 16.15
+          }
+        }
+      },
+      "best_lines": 1046
+    }
+  ],
+  "wall_time_sec": 40.16,
+  "token_usage": {
+    "api_calls": 36,
+    "prompt_tokens": 1726472,
+    "completion_tokens": 5838,
+    "cache_hit_tokens": 1634432,
+    "total_tokens": 1732310,
+    "total_latency_sec": 38.78
+  }
+}

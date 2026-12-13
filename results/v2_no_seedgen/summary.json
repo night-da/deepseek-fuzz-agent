@@ -1,0 +1,468 @@
+{
+  "mode": "v2",
+  "termination_reason": "max_llm_steps",
+  "fuzz_rounds_executed": 6,
+  "compile_attempts": 6,
+  "compile_successes": 6,
+  "sanitizer_failures": 0,
+  "hotspot_calls": 6,
+  "seed_gen_calls": 0,
+  "rollback_calls": 0,
+  "baseline_coverage": {
+    "total": {
+      "lines_covered": 1046,
+      "lines_total": 3656,
+      "line_pct": 28.61,
+      "funcs_covered": 52,
+      "funcs_total": 111,
+      "func_pct": 46.85,
+      "branches_covered": 394,
+      "branches_total": 1830,
+      "branch_pct": 21.53
+    },
+    "files": {
+      "archive_read.c": {
+        "lines_covered": 559,
+        "lines_total": 1160,
+        "line_pct": 48.19,
+        "funcs_covered": 32,
+        "funcs_total": 55,
+        "func_pct": 58.18,
+        "branches_covered": 177,
+        "branches_total": 486,
+        "branch_pct": 36.42
+      },
+      "archive_read_support_format_tar.c": {
+        "lines_covered": 487,
+        "lines_total": 2496,
+        "line_pct": 19.51,
+        "funcs_covered": 20,
+        "funcs_total": 56,
+        "func_pct": 35.71,
+        "branches_covered": 217,
+        "branches_total": 1344,
+        "branch_pct": 16.15
+      }
+    }
+  },
+  "best_coverage": {
+    "total": {
+      "lines_covered": 2118,
+      "lines_total": 3656,
+      "line_pct": 57.93,
+      "funcs_covered": 84,
+      "funcs_total": 111,
+      "func_pct": 75.68,
+      "branches_covered": 905,
+      "branches_total": 1830,
+      "branch_pct": 49.45
+    },
+    "files": {
+      "archive_read.c": {
+        "lines_covered": 744,
+        "lines_total": 1160,
+        "line_pct": 64.14,
+        "funcs_covered": 42,
+        "funcs_total": 55,
+        "func_pct": 76.36,
+        "branches_covered": 263,
+        "branches_total": 486,
+        "branch_pct": 54.12
+      },
+      "archive_read_support_format_tar.c": {
+        "lines_covered": 1374,
+        "lines_total": 2496,
+        "line_pct": 55.05,
+        "funcs_covered": 42,
+        "funcs_total": 56,
+        "func_pct": 75,
+        "branches_covered": 642,
+        "branches_total": 1344,
+        "branch_pct": 47.77
+      }
+    }
+  },
+  "final_coverage": {
+    "total": {
+      "lines_covered": 2118,
+      "lines_total": 3656,
+      "line_pct": 57.93,
+      "funcs_covered": 84,
+      "funcs_total": 111,
+      "func_pct": 75.68,
+      "branches_covered": 905,
+      "branches_total": 1830,
+      "branch_pct": 49.45
+    },
+    "files": {
+      "archive_read.c": {
+        "lines_covered": 744,
+        "lines_total": 1160,
+        "line_pct": 64.14,
+        "funcs_covered": 42,
+        "funcs_total": 55,
+        "func_pct": 76.36,
+        "branches_covered": 263,
+        "branches_total": 486,
+        "branch_pct": 54.12
+      },
+      "archive_read_support_format_tar.c": {
+        "lines_covered": 1374,
+        "lines_total": 2496,
+        "line_pct": 55.05,
+        "funcs_covered": 42,
+        "funcs_total": 56,
+        "func_pct": 75,
+        "branches_covered": 642,
+        "branches_total": 1344,
+        "branch_pct": 47.77
+      }
+    }
+  },
+  "final_compile_ok": true,
+  "final_fuzz_ok": true,
+  "final_sanitizer": {
+    "has_error": false,
+    "kind": "none",
+    "origin": "none",
+    "summary": ""
+  },
+  "agent_summary": "",
+  "rounds": [
+    {
+      "round": 0,
+      "hypothesis": "Baseline B0",
+      "compile_ok": true,
+      "fuzz_ok": true,
+      "coverage": {
+        "total": {
+          "lines_covered": 1046,
+          "lines_total": 3656,
+          "line_pct": 28.61,
+          "funcs_covered": 52,
+          "funcs_total": 111,
+          "func_pct": 46.85,
+          "branches_covered": 394,
+          "branches_total": 1830,
+          "branch_pct": 21.53
+        },
+        "files": {
+          "archive_read.c": {
+            "lines_covered": 559,
+            "lines_total": 1160,
+            "line_pct": 48.19,
+            "funcs_covered": 32,
+            "funcs_total": 55,
+            "func_pct": 58.18,
+            "branches_covered": 177,
+            "branches_total": 486,
+            "branch_pct": 36.42
+          },
+          "archive_read_support_format_tar.c": {
+            "lines_covered": 487,
+            "lines_total": 2496,
+            "line_pct": 19.51,
+            "funcs_covered": 20,
+            "funcs_total": 56,
+            "func_pct": 35.71,
+            "branches_covered": 217,
+            "branches_total": 1344,
+            "branch_pct": 16.15
+          }
+        }
+      },
+      "best_lines": 1046
+    },
+    {
+      "round": 1,
+      "hypothesis": "Richer driver exercising all formats/filters, custom callbacks, seek, data_block, and tar options plus PAX dictionary should reach pax_attribute/header_pax_records and archive_read seek paths.",
+      "compile_ok": true,
+      "fuzz_ok": true,
+      "sanitizer_kind": "none",
+      "coverage": {
+        "total": {
+          "lines_covered": 936,
+          "lines_total": 3656,
+          "line_pct": 25.6,
+          "funcs_covered": 57,
+          "funcs_total": 111,
+          "func_pct": 51.35,
+          "branches_covered": 345,
+          "branches_total": 1830,
+          "branch_pct": 18.85
+        },
+        "files": {
+          "archive_read.c": {
+            "lines_covered": 744,
+            "lines_total": 1160,
+            "line_pct": 64.14,
+            "funcs_covered": 45,
+            "funcs_total": 55,
+            "func_pct": 81.82,
+            "branches_covered": 258,
+            "branches_total": 486,
+            "branch_pct": 53.09
+          },
+          "archive_read_support_format_tar.c": {
+            "lines_covered": 192,
+            "lines_total": 2496,
+            "line_pct": 7.69,
+            "funcs_covered": 12,
+            "funcs_total": 56,
+            "func_pct": 21.43,
+            "branches_covered": 87,
+            "branches_total": 1344,
+            "branch_pct": 6.47
+          }
+        }
+      },
+      "best_lines": 1046,
+      "improved_best": false,
+      "corpus_seed_count": 4
+    },
+    {
+      "round": 2,
+      "hypothesis": "Keeping full buffer intact (variant from hash, not consumed byte) restores tar format detection while retaining the archive_read.c callback/seek gains.",
+      "compile_ok": true,
+      "fuzz_ok": true,
+      "sanitizer_kind": "none",
+      "coverage": {
+        "total": {
+          "lines_covered": 1317,
+          "lines_total": 3656,
+          "line_pct": 36.02,
+          "funcs_covered": 68,
+          "funcs_total": 111,
+          "func_pct": 61.26,
+          "branches_covered": 518,
+          "branches_total": 1830,
+          "branch_pct": 28.31
+        },
+        "files": {
+          "archive_read.c": {
+            "lines_covered": 786,
+            "lines_total": 1160,
+            "line_pct": 67.76,
+            "funcs_covered": 45,
+            "funcs_total": 55,
+            "func_pct": 81.82,
+            "branches_covered": 286,
+            "branches_total": 486,
+            "branch_pct": 58.85
+          },
+          "archive_read_support_format_tar.c": {
+            "lines_covered": 531,
+            "lines_total": 2496,
+            "line_pct": 21.27,
+            "funcs_covered": 23,
+            "funcs_total": 56,
+            "func_pct": 41.07,
+            "branches_covered": 232,
+            "branches_total": 1344,
+            "branch_pct": 17.26
+          }
+        }
+      },
+      "best_lines": 1317,
+      "improved_best": true,
+      "corpus_seed_count": 4
+    },
+    {
+      "round": 3,
+      "hypothesis": "Synthesizing valid PAX 'x'/'g' extension archives with correct checksums will finally exercise header_pax_records and pax_attribute (currently 0%).",
+      "compile_ok": true,
+      "fuzz_ok": true,
+      "sanitizer_kind": "none",
+      "coverage": {
+        "total": {
+          "lines_covered": 1828,
+          "lines_total": 3656,
+          "line_pct": 50,
+          "funcs_covered": 81,
+          "funcs_total": 111,
+          "func_pct": 72.97,
+          "branches_covered": 763,
+          "branches_total": 1830,
+          "branch_pct": 41.69
+        },
+        "files": {
+          "archive_read.c": {
+            "lines_covered": 768,
+            "lines_total": 1160,
+            "line_pct": 66.21,
+            "funcs_covered": 43,
+            "funcs_total": 55,
+            "func_pct": 78.18,
+            "branches_covered": 274,
+            "branches_total": 486,
+            "branch_pct": 56.38
+          },
+          "archive_read_support_format_tar.c": {
+            "lines_covered": 1060,
+            "lines_total": 2496,
+            "line_pct": 42.47,
+            "funcs_covered": 38,
+            "funcs_total": 56,
+            "func_pct": 67.86,
+            "branches_covered": 489,
+            "branches_total": 1344,
+            "branch_pct": 36.38
+          }
+        }
+      },
+      "best_lines": 1828,
+      "improved_best": true,
+      "corpus_seed_count": 4
+    },
+    {
+      "round": 4,
+      "hypothesis": "Adding synthetic GNU-format, Solaris ACL, and rich PAX (sparse/ACL/xattr/base64) archives will cover header_gnutar, header_Solaris_ACL, base64_decode, and more of pax_attribute.",
+      "compile_ok": true,
+      "fuzz_ok": true,
+      "sanitizer_kind": "none",
+      "coverage": {
+        "total": {
+          "lines_covered": 2070,
+          "lines_total": 3656,
+          "line_pct": 56.62,
+          "funcs_covered": 84,
+          "funcs_total": 111,
+          "func_pct": 75.68,
+          "branches_covered": 883,
+          "branches_total": 1830,
+          "branch_pct": 48.25
+        },
+        "files": {
+          "archive_read.c": {
+            "lines_covered": 735,
+            "lines_total": 1160,
+            "line_pct": 63.36,
+            "funcs_covered": 43,
+            "funcs_total": 55,
+            "func_pct": 78.18,
+            "branches_covered": 259,
+            "branches_total": 486,
+            "branch_pct": 53.29
+          },
+          "archive_read_support_format_tar.c": {
+            "lines_covered": 1335,
+            "lines_total": 2496,
+            "line_pct": 53.49,
+            "funcs_covered": 41,
+            "funcs_total": 56,
+            "func_pct": 73.21,
+            "branches_covered": 624,
+            "branches_total": 1344,
+            "branch_pct": 46.43
+          }
+        }
+      },
+      "best_lines": 2070,
+      "improved_best": true,
+      "corpus_seed_count": 4
+    },
+    {
+      "round": 5,
+      "hypothesis": "Valid base64-encoded ACL values should finally exercise pax_attribute_SCHILY_acl and base64_decode; hdrcharset BINARY/UTF-8 records cover more pax_attribute branches.",
+      "compile_ok": true,
+      "fuzz_ok": true,
+      "sanitizer_kind": "none",
+      "coverage": {
+        "total": {
+          "lines_covered": 2118,
+          "lines_total": 3656,
+          "line_pct": 57.93,
+          "funcs_covered": 84,
+          "funcs_total": 111,
+          "func_pct": 75.68,
+          "branches_covered": 905,
+          "branches_total": 1830,
+          "branch_pct": 49.45
+        },
+        "files": {
+          "archive_read.c": {
+            "lines_covered": 744,
+            "lines_total": 1160,
+            "line_pct": 64.14,
+            "funcs_covered": 42,
+            "funcs_total": 55,
+            "func_pct": 76.36,
+            "branches_covered": 263,
+            "branches_total": 486,
+            "branch_pct": 54.12
+          },
+          "archive_read_support_format_tar.c": {
+            "lines_covered": 1374,
+            "lines_total": 2496,
+            "line_pct": 55.05,
+            "funcs_covered": 42,
+            "funcs_total": 56,
+            "func_pct": 75,
+            "branches_covered": 642,
+            "branches_total": 1344,
+            "branch_pct": 47.77
+          }
+        }
+      },
+      "best_lines": 2118,
+      "improved_best": true,
+      "corpus_seed_count": 4
+    },
+    {
+      "round": 6,
+      "hypothesis": "Corrected base64 ACL value (dXNlcjo6cnd4Cg== = \"user::rwx\\n\") should finally exercise pax_attribute_SCHILY_acl and base64_decode.",
+      "compile_ok": true,
+      "fuzz_ok": true,
+      "sanitizer_kind": "none",
+      "coverage": {
+        "total": {
+          "lines_covered": 2118,
+          "lines_total": 3656,
+          "line_pct": 57.93,
+          "funcs_covered": 84,
+          "funcs_total": 111,
+          "func_pct": 75.68,
+          "branches_covered": 905,
+          "branches_total": 1830,
+          "branch_pct": 49.45
+        },
+        "files": {
+          "archive_read.c": {
+            "lines_covered": 744,
+            "lines_total": 1160,
+            "line_pct": 64.14,
+            "funcs_covered": 42,
+            "funcs_total": 55,
+            "func_pct": 76.36,
+            "branches_covered": 263,
+            "branches_total": 486,
+            "branch_pct": 54.12
+          },
+          "archive_read_support_format_tar.c": {
+            "lines_covered": 1374,
+            "lines_total": 2496,
+            "line_pct": 55.05,
+            "funcs_covered": 42,
+            "funcs_total": 56,
+            "func_pct": 75,
+            "branches_covered": 642,
+            "branches_total": 1344,
+            "branch_pct": 47.77
+          }
+        }
+      },
+      "best_lines": 2118,
+      "improved_best": false,
+      "corpus_seed_count": 4
+    }
+  ],
+  "wall_time_sec": 283.29,
+  "token_usage": {
+    "api_calls": 36,
+    "prompt_tokens": 1473620,
+    "completion_tokens": 59736,
+    "cache_hit_tokens": 1407616,
+    "total_tokens": 1533356,
+    "total_latency_sec": 145.16
+  }
+}

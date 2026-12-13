@@ -1,0 +1,106 @@
+{
+  "mode": "one-shot",
+  "termination_reason": "single_shot_complete",
+  "baseline_coverage": {
+    "total": {
+      "lines_covered": 1046,
+      "lines_total": 3656,
+      "line_pct": 28.61,
+      "funcs_covered": 52,
+      "funcs_total": 111,
+      "func_pct": 46.85,
+      "branches_covered": 394,
+      "branches_total": 1830,
+      "branch_pct": 21.53
+    },
+    "files": {
+      "archive_read.c": {
+        "lines_covered": 559,
+        "lines_total": 1160,
+        "line_pct": 48.19,
+        "funcs_covered": 32,
+        "funcs_total": 55,
+        "func_pct": 58.18,
+        "branches_covered": 177,
+        "branches_total": 486,
+        "branch_pct": 36.42
+      },
+      "archive_read_support_format_tar.c": {
+        "lines_covered": 487,
+        "lines_total": 2496,
+        "line_pct": 19.51,
+        "funcs_covered": 20,
+        "funcs_total": 56,
+        "func_pct": 35.71,
+        "branches_covered": 217,
+        "branches_total": 1344,
+        "branch_pct": 16.15
+      }
+    }
+  },
+  "final_coverage": {},
+  "compile_ok": false,
+  "fuzz_ok": false,
+  "sanitizer": {},
+  "compile_error": "JSON parse error: Unterminated string starting at: line 1 column 5572 (char 5571)",
+  "rationale": "JSON parse error: Unterminated string starting at: line 1 column 5572 (char 5571)",
+  "rounds": [
+    {
+      "round": 0,
+      "compile_ok": true,
+      "fuzz_ok": true,
+      "coverage": {
+        "total": {
+          "lines_covered": 1046,
+          "lines_total": 3656,
+          "line_pct": 28.61,
+          "funcs_covered": 52,
+          "funcs_total": 111,
+          "func_pct": 46.85,
+          "branches_covered": 394,
+          "branches_total": 1830,
+          "branch_pct": 21.53
+        },
+        "files": {
+          "archive_read.c": {
+            "lines_covered": 559,
+            "lines_total": 1160,
+            "line_pct": 48.19,
+            "funcs_covered": 32,
+            "funcs_total": 55,
+            "func_pct": 58.18,
+            "branches_covered": 177,
+            "branches_total": 486,
+            "branch_pct": 36.42
+          },
+          "archive_read_support_format_tar.c": {
+            "lines_covered": 487,
+            "lines_total": 2496,
+            "line_pct": 19.51,
+            "funcs_covered": 20,
+            "funcs_total": 56,
+            "func_pct": 35.71,
+            "branches_covered": 217,
+            "branches_total": 1344,
+            "branch_pct": 16.15
+          }
+        }
+      }
+    },
+    {
+      "round": 1,
+      "compile_ok": false,
+      "fuzz_ok": false,
+      "coverage": {}
+    }
+  ],
+  "wall_time_sec": 14.28,
+  "token_usage": {
+    "api_calls": 1,
+    "prompt_tokens": 843,
+    "completion_tokens": 4096,
+    "cache_hit_tokens": 0,
+    "total_tokens": 4939,
+    "total_latency_sec": 13.86
+  }
+}

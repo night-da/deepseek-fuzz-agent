@@ -1,0 +1,66 @@
+{
+  "benchmark": "libarchive-3.8.11-magma-style-6bugs",
+  "description": "Six layered Magma-style canary bugs injected strictly into an offline evaluation build (-DFUZZ_BUG_BENCH). Agents iterate on unmodified libarchive 3.8.11 and are evaluated completely blind.",
+  "bugs": [
+    {
+      "id": "BUG-01",
+      "tier": "Tier-1 (Basic USTAR)",
+      "file": "libarchive/libarchive/archive_read_support_format_tar.c",
+      "function": "header_ustar",
+      "vulnerability_class": "Off-by-one / missing-slash prefix-name join (CWE-193)",
+      "anchor": "\t\tif (header->prefix[0]) {\n\t\t\tarchive_strncpy(&as, header->prefix, sizeof(header->prefix));",
+      "inject_after": "\t\t\tFUZZ_BUG_CHECK(0, archive_strlen(&as) > 0 && as.s[archive_strlen(&as) - 1] != '/');",
+      "description": "Triggered when a USTAR header specifies a non-empty prefix field not terminated with '/'."
+    },
+    {
+      "id": "BUG-02",
+      "tier": "Tier-2 (Reader API)",
+      "file": "libarchive/libarchive/archive_read_support_format_tar.c",
+      "function": "archive_read_format_tar_options",
+      "vulnerability_class": "Format option state mismatch (CWE-665)",
+      "anchor": "\tstruct tar *tar = a->format->data;\n\tint ret = ARCHIVE_FAILED;",
+      "inject_after": "\tFUZZ_BUG_CHECK(1, key != NULL && (strcmp(key, \"hdrcharset\") == 0 || strcmp(key, \"compat-2x\") == 0 || strcmp(key, \"mac-ext\") == 0 || strcmp(key, \"read_concatenated_archives\") == 0));",
+      "description": "Triggered when the driver configures TAR reader options via archive_read_set_options / archive_read_set_format_option."
+    },
+    {
+      "id": "BUG-03",
+      "tier": "Tier-2 (Reader API)",
+      "file": "libarchive/libarchive/archive_read.c",
+      "function": "archive_seek_data",
+      "vulnerability_class": "Unchecked seek-data state transition (CWE-754)",
+      "anchor": "\tarchive_check_magic(_a, ARCHIVE_READ_MAGIC, ARCHIVE_STATE_DATA,\n\t    \"archive_seek_data_block\");",
+      "inject_after": "\tFUZZ_BUG_CHECK(2, offset != 0 || whence != SEEK_SET);",
+      "description": "Triggered when the driver invokes archive_seek_data() in ARCHIVE_STATE_DATA with a non-trivial offset or whence."
+    },
+    {
+      "id": "BUG-04",
+      "tier": "Tier-3 (Deep PAX Format)",
+      "file": "libarchive/libarchive/archive_read_support_format_tar.c",
+      "function": "pax_attribute",
+      "vulnerability_class": "PAX extended key=value parser edge case (CWE-125)",
+      "anchor": "\tint64_t t;\n\tlong n;\n\tconst char *p;\n\tint err = ARCHIVE_OK;",
+      "inject_after": "\tFUZZ_BUG_CHECK(3, key != NULL && key_length >= 4 && value_length > 0);",
+      "description": "Triggered when parsing a valid checksum-verified PAX 'x'/'g' extended header with a key=value attribute."
+    },
+    {
+      "id": "BUG-05",
+      "tier": "Tier-3 (Deep GNU Format)",
+      "file": "libarchive/libarchive/archive_read_support_format_tar.c",
+      "function": "header_gnu_longname",
+      "vulnerability_class": "GNU 'L' longname >100B buffer boundary (CWE-120)",
+      "anchor": "\terr = read_body_to_string(a, tar, &longname, h, unconsumed);",
+      "inject_after": "\tFUZZ_BUG_CHECK(4, err == ARCHIVE_OK && archive_strlen(&longname) > 100);",
+      "description": "Triggered when parsing a checksum-verified GNU 'L' long filename header exceeding the 100-byte USTAR name limit."
+    },
+    {
+      "id": "BUG-06",
+      "tier": "Tier-3 (Deep Base-256)",
+      "file": "libarchive/libarchive/archive_read_support_format_tar.c",
+      "function": "tar_atol256",
+      "vulnerability_class": "Base-256 signed integer sign-extension overflow (CWE-190)",
+      "anchor": "\t/* Extend 7-bit 2s-comp to 8-bit 2s-comp, decide sign. */\n\tc = *p;",
+      "inject_after": "\tFUZZ_BUG_CHECK(5, char_cnt >= 8 && ((c & 0x80) != 0));",
+      "description": "Triggered when decoding a checksum-verified TAR header containing a base-256 encoded numeric field (high bit 0x80 set)."
+    }
+  ]
+}

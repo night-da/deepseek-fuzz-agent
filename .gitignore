@@ -1,0 +1,36 @@
+# Byte-compiled / optimized files
+__pycache__/
+*.py[cod]
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Environments
+.env
+.env.*
+!.env.example
+.venv/
+
+# Test & linter caches
+.pytest_cache/
+.pytest_tmp/
+.ruff_cache/
+
+# Editors & OS
+.vscode/
+*.code-workspace
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local tooling & Fuzzing artifacts
+.mcp-trash/
+/work/
+*.profraw
+*.profdata
+crash-*
+leak-*
+timeout-*
+oom-*

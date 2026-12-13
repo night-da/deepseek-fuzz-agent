@@ -1,0 +1,7 @@
+0ustar  path=file.txt
+size=5
+mtime=1234567890
+uid=1000
+gid=1000
+uname=user
+gname=group

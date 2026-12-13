@@ -1,0 +1,138 @@
+{
+  "mode": "oneshot_k",
+  "k": 5,
+  "compile_successes": 4,
+  "fuzz_successes": 4,
+  "compile_rate": 0.8,
+  "fuzz_pass_rate": 0.8,
+  "best_trial": 3,
+  "best_lines_covered": 1335,
+  "best_line_pct": 36.52,
+  "mean_lines_covered": 1189.5,
+  "mean_all_trials_lines": 951.6,
+  "token_usage": {
+    "api_calls": 5,
+    "prompt_tokens": 7690,
+    "completion_tokens": 20480,
+    "cache_hit_tokens": 5744,
+    "total_tokens": 28170,
+    "total_latency_sec": 48.39
+  },
+  "trials": [
+    {
+      "trial": 1,
+      "compile_ok": true,
+      "fuzz_ok": true,
+      "lines_covered": 1272,
+      "line_pct": 34.79,
+      "funcs_covered": 69,
+      "branch_pct": 27.38,
+      "compile_error": "",
+      "sanitizer": {
+        "has_error": false,
+        "kind": "none",
+        "origin": "none",
+        "summary": ""
+      },
+      "token_usage": {
+        "api_calls": 1,
+        "prompt_tokens": 1538,
+        "completion_tokens": 4096,
+        "cache_hit_tokens": 128,
+        "total_tokens": 5634,
+        "total_latency_sec": 9.18
+      }
+    },
+    {
+      "trial": 2,
+      "compile_ok": true,
+      "fuzz_ok": true,
+      "lines_covered": 829,
+      "line_pct": 22.68,
+      "funcs_covered": 47,
+      "branch_pct": 17.32,
+      "compile_error": "",
+      "sanitizer": {
+        "has_error": false,
+        "kind": "none",
+        "origin": "none",
+        "summary": ""
+      },
+      "token_usage": {
+        "api_calls": 1,
+        "prompt_tokens": 1538,
+        "completion_tokens": 4096,
+        "cache_hit_tokens": 1404,
+        "total_tokens": 5634,
+        "total_latency_sec": 9.9
+      }
+    },
+    {
+      "trial": 3,
+      "compile_ok": true,
+      "fuzz_ok": true,
+      "lines_covered": 1335,
+      "line_pct": 36.52,
+      "funcs_covered": 69,
+      "branch_pct": 28.63,
+      "compile_error": "",
+      "sanitizer": {
+        "has_error": false,
+        "kind": "none",
+        "origin": "none",
+        "summary": ""
+      },
+      "token_usage": {
+        "api_calls": 1,
+        "prompt_tokens": 1538,
+        "completion_tokens": 4096,
+        "cache_hit_tokens": 1404,
+        "total_tokens": 5634,
+        "total_latency_sec": 10.16
+      }
+    },
+    {
+      "trial": 4,
+      "compile_ok": false,
+      "fuzz_ok": false,
+      "lines_covered": 0,
+      "line_pct": 0.0,
+      "funcs_covered": 0,
+      "branch_pct": 0.0,
+      "compile_error": "[1/2] Building C object CMakeFiles/fuzz_driver.dir/driver.c.o\nFAILED: CMakeFiles/fuzz_driver.dir/driver.c.o \n/usr/lib/llvm-18/bin/clang-18  -I<WORKSPACE>/workspaces/ws_oneshot_k5_t4/libarchive/libarchive -I<WORKSPACE>/workspaces/ws_oneshot_k5_t4/libarchive/libarchive/. -O2 -g -DNDEBUG -O1 -g -fno-omit-frame-pointer -fsanitize=fuzzer-no-link,address -fprofile-i",
+      "sanitizer": {},
+      "token_usage": {
+        "api_calls": 1,
+        "prompt_tokens": 1538,
+        "completion_tokens": 4096,
+        "cache_hit_tokens": 1404,
+        "total_tokens": 5634,
+        "total_latency_sec": 9.0
+      }
+    },
+    {
+      "trial": 5,
+      "compile_ok": true,
+      "fuzz_ok": true,
+      "lines_covered": 1322,
+      "line_pct": 36.16,
+      "funcs_covered": 70,
+      "branch_pct": 27.98,
+      "compile_error": "",
+      "sanitizer": {
+        "has_error": false,
+        "kind": "none",
+        "origin": "none",
+        "summary": ""
+      },
+      "token_usage": {
+        "api_calls": 1,
+        "prompt_tokens": 1538,
+        "completion_tokens": 4096,
+        "cache_hit_tokens": 1404,
+        "total_tokens": 5634,
+        "total_latency_sec": 10.15
+      }
+    }
+  ]
+}

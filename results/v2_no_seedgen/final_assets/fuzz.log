@@ -1,0 +1,681 @@
+
+Dictionary: 49 entries
+INFO: Running with entropic power schedule (0xFF, 100).
+INFO: Seed: 17
+INFO: Loaded 1 modules   (13456 inline 8-bit counters): 13456 [0x5d99efa23138, 0x5d99efa265c8), 
+INFO: Loaded 1 PC tables (13456 PCs): 13456 [0x5d99efa265c8,0x5d99efa5aec8), 
+INFO:        4 files found in <WORKSPACE>/workspaces/ws_v2_no_seedgen/_agent_run/corpus
+INFO: seed corpus: files: 4 min: 87b max: 10240b total: 30807b rss: 33Mb
+#5	INITED cov: 886 ft: 1147 corp: 4/30Kb exec/s: 0 rss: 36Mb
+#8	NEW    cov: 886 ft: 1152 corp: 5/30Kb lim: 10240 exec/s: 0 rss: 36Mb L: 87/10240 MS: 3 ChangeByte-ChangeByte-ChangeBinInt-
+#10	NEW    cov: 887 ft: 1217 corp: 6/39Kb lim: 10240 exec/s: 0 rss: 37Mb L: 9735/10240 MS: 2 ChangeBinInt-CrossOver-
+	NEW_FUNC[1/1]: 0x5d99ef860b40 in archive_set_filter_option _agent_work/build/./libarchive/libarchive/archive_read_set_options.c:113
+#12	NEW    cov: 902 ft: 1233 corp: 7/47Kb lim: 10240 exec/s: 0 rss: 37Mb L: 8402/10240 MS: 2 ChangeByte-EraseBytes-
+	NEW_FUNC[1/2]: 0x5d99ef855900 in archive_entry_sparse_add_entry _agent_work/build/./libarchive/libarchive/archive_entry_sparse.c:54
+	NEW_FUNC[2/2]: 0x5d99ef8f19a0 in gnu_sparse_01_parse _agent_work/build/./libarchive/libarchive/archive_read_support_format_tar.c:3374
+#18	NEW    cov: 956 ft: 1357 corp: 8/56Kb lim: 10240 exec/s: 0 rss: 39Mb L: 8417/10240 MS: 1 InsertRepeatedBytes-
+#20	NEW    cov: 956 ft: 1358 corp: 9/64Kb lim: 10240 exec/s: 0 rss: 39Mb L: 8483/10240 MS: 2 InsertRepeatedBytes-InsertRepeatedBytes-
+	NEW_FUNC[1/2]: 0x5d99ef8495f0 in build_sol _agent_work/build/./fuzz/driver.c:173
+	NEW_FUNC[2/2]: 0x5d99ef8ecc00 in read_body_to_string _agent_work/build/./libarchive/libarchive/archive_read_support_format_tar.c:1301
+#22	NEW    cov: 968 ft: 1377 corp: 10/73Kb lim: 10240 exec/s: 0 rss: 39Mb L: 9812/10240 MS: 2 CopyPart-InsertRepeatedBytes-
+#26	REDUCE cov: 968 ft: 1377 corp: 10/68Kb lim: 10240 exec/s: 0 rss: 39Mb L: 4324/10240 MS: 4 CopyPart-EraseBytes-EraseBytes-InsertRepeatedBytes-
+#28	NEW    cov: 969 ft: 1395 corp: 11/68Kb lim: 10240 exec/s: 0 rss: 39Mb L: 174/10240 MS: 2 ChangeBit-CrossOver-
+#29	NEW    cov: 971 ft: 1398 corp: 12/77Kb lim: 10240 exec/s: 0 rss: 39Mb L: 9813/10240 MS: 1 InsertByte-
+#30	NEW    cov: 973 ft: 1406 corp: 13/86Kb lim: 10240 exec/s: 0 rss: 40Mb L: 8507/10240 MS: 1 InsertRepeatedBytes-
+	NEW_FUNC[1/1]: 0x5d99ef8646b0 in archive_read_support_filter_none _agent_work/build/./libarchive/libarchive/archive_read_support_filter_none.c:46
+#32	NEW    cov: 977 ft: 1420 corp: 14/94Kb lim: 10240 exec/s: 0 rss: 40Mb L: 8494/10240 MS: 2 InsertRepeatedBytes-InsertByte-
+#39	NEW    cov: 977 ft: 1423 corp: 15/102Kb lim: 10240 exec/s: 0 rss: 40Mb L: 7740/10240 MS: 2 CopyPart-EraseBytes-
+	NEW_FUNC[1/1]: 0x5d99ef8e46b0 in archive_read_support_format_gnutar _agent_work/build/./libarchive/libarchive/archive_read_support_format_tar.c:258
+#42	NEW    cov: 983 ft: 1440 corp: 16/111Kb lim: 10240 exec/s: 0 rss: 41Mb L: 9792/10240 MS: 3 ManualDict-CopyPart-CMP- DE: "Mac OS X xattr"-"\305\260\336\000"-
+#44	NEW    cov: 984 ft: 1443 corp: 17/111Kb lim: 10240 exec/s: 0 rss: 41Mb L: 174/10240 MS: 2 ChangeBit-CMP- DE: "\377\377\377\377\377\377\377?"-
+	NEW_FUNC[1/11]: 0x5d99ef84be10 in archive_entry_atime_is_set _agent_work/build/./libarchive/libarchive/archive_entry.c:283
+	NEW_FUNC[2/11]: 0x5d99ef84bf50 in archive_entry_ctime_is_set _agent_work/build/./libarchive/libarchive/archive_entry.c:313
+#56	NEW    cov: 1052 ft: 1687 corp: 18/120Kb lim: 10240 exec/s: 0 rss: 42Mb L: 8431/10240 MS: 2 ChangeByte-PersAutoDict- DE: "Mac OS X xattr"-
+#57	NEW    cov: 1052 ft: 1688 corp: 19/128Kb lim: 10240 exec/s: 0 rss: 42Mb L: 8874/10240 MS: 1 EraseBytes-
+#61	NEW    cov: 1056 ft: 1701 corp: 20/137Kb lim: 10240 exec/s: 0 rss: 42Mb L: 8701/10240 MS: 4 ChangeBinInt-ManualDict-ChangeByte-EraseBytes- DE: "atime="-
+#65	NEW    cov: 1056 ft: 1703 corp: 21/142Kb lim: 10240 exec/s: 0 rss: 43Mb L: 4884/10240 MS: 4 ChangeByte-ChangeBit-EraseBytes-ManualDict- DE: "ctime="-
+	NEW_FUNC[1/6]: 0x5d99ef84b0f0 in se_cb _agent_work/build/./fuzz/driver.c:22
+	NEW_FUNC[2/6]: 0x5d99ef85cc30 in __archive_read_seek _agent_work/build/./libarchive/libarchive/archive_read.c:1766
+#66	NEW    cov: 1117 ft: 1777 corp: 22/142Kb lim: 10240 exec/s: 0 rss: 43Mb L: 175/10240 MS: 1 InsertByte-
+#68	NEW    cov: 1117 ft: 1781 corp: 23/150Kb lim: 10240 exec/s: 0 rss: 43Mb L: 8701/10240 MS: 2 ChangeByte-ManualDict- DE: "GNU.sparse.name="-
+#70	REDUCE cov: 1119 ft: 1783 corp: 24/154Kb lim: 10240 exec/s: 0 rss: 43Mb L: 4357/10240 MS: 2 ChangeBit-InsertRepeatedBytes-
+#71	NEW    cov: 1119 ft: 1787 corp: 25/159Kb lim: 10240 exec/s: 0 rss: 44Mb L: 4885/10240 MS: 1 InsertByte-
+#73	NEW    cov: 1125 ft: 1800 corp: 26/159Kb lim: 10240 exec/s: 0 rss: 44Mb L: 175/10240 MS: 2 InsertByte-CMP- DE: "\001!L\030"-
+#81	NEW    cov: 1125 ft: 1801 corp: 27/169Kb lim: 10240 exec/s: 0 rss: 44Mb L: 10069/10240 MS: 3 CopyPart-ChangeByte-CopyPart-
+#82	NEW    cov: 1125 ft: 1813 corp: 28/179Kb lim: 10240 exec/s: 0 rss: 45Mb L: 9838/10240 MS: 1 CopyPart-
+#83	NEW    cov: 1129 ft: 1821 corp: 29/179Kb lim: 10240 exec/s: 0 rss: 45Mb L: 91/10240 MS: 1 PersAutoDict- DE: "\001!L\030"-
+#86	NEW    cov: 1129 ft: 1822 corp: 30/179Kb lim: 10240 exec/s: 0 rss: 45Mb L: 283/10240 MS: 3 PersAutoDict-ChangeBinInt-InsertRepeatedBytes- DE: "Mac OS X xattr"-
+#92	NEW    cov: 1131 ft: 1824 corp: 31/179Kb lim: 10240 exec/s: 0 rss: 45Mb L: 93/10240 MS: 1 PersAutoDict- DE: "atime="-
+#97	NEW    cov: 1132 ft: 1829 corp: 32/179Kb lim: 10240 exec/s: 0 rss: 45Mb L: 103/10240 MS: 5 CMP-PersAutoDict-ChangeASCIIInt-PersAutoDict-InsertRepeatedBytes- DE: "\012\000\000\000"-"atime="-"ctime="-
+#105	NEW    cov: 1139 ft: 1844 corp: 33/179Kb lim: 10240 exec/s: 0 rss: 46Mb L: 115/10240 MS: 3 PersAutoDict-ChangeASCIIInt-PersAutoDict- DE: "atime="-"ctime="-
+#107	NEW    cov: 1148 ft: 1853 corp: 34/183Kb lim: 10240 exec/s: 0 rss: 46Mb L: 3535/10240 MS: 2 ChangeASCIIInt-CrossOver-
+#117	NEW    cov: 1150 ft: 1856 corp: 35/183Kb lim: 10240 exec/s: 0 rss: 47Mb L: 129/10240 MS: 5 CMP-ChangeBinInt-ChangeBit-InsertRepeatedBytes-EraseBytes- DE: "\003\000"-
+#120	NEW    cov: 1150 ft: 1858 corp: 36/183Kb lim: 10240 exec/s: 0 rss: 47Mb L: 89/10240 MS: 3 ShuffleBytes-InsertByte-InsertByte-
+#128	NEW    cov: 1150 ft: 1862 corp: 37/191Kb lim: 10240 exec/s: 0 rss: 47Mb L: 8446/10240 MS: 3 ShuffleBytes-ManualDict-PersAutoDict- DE: "compat-2x"-"atime="-
+#129	NEW    cov: 1150 ft: 1864 corp: 38/195Kb lim: 10240 exec/s: 0 rss: 47Mb L: 3539/10240 MS: 1 CrossOver-
+#134	NEW    cov: 1152 ft: 1867 corp: 39/199Kb lim: 10240 exec/s: 0 rss: 48Mb L: 3745/10240 MS: 5 EraseBytes-EraseBytes-CMP-CMP-InsertByte- DE: "\010\000\000\000"-"0ust"-
+#152	NEW    cov: 1152 ft: 1868 corp: 40/206Kb lim: 10240 exec/s: 0 rss: 49Mb L: 7768/10240 MS: 3 ManualDict-ShuffleBytes-PersAutoDict- DE: "LIBARCHIVE.creationtime="-"0ust"-
+#159	NEW    cov: 1152 ft: 1869 corp: 41/206Kb lim: 10240 exec/s: 0 rss: 49Mb L: 104/10240 MS: 2 InsertByte-ChangeByte-
+#170	NEW    cov: 1157 ft: 1874 corp: 42/216Kb lim: 10240 exec/s: 0 rss: 50Mb L: 9624/10240 MS: 1 CopyPart-
+#172	NEW    cov: 1157 ft: 1875 corp: 43/216Kb lim: 10240 exec/s: 0 rss: 50Mb L: 104/10240 MS: 2 ManualDict-ChangeByte- DE: "mtime="-
+#206	NEW    cov: 1157 ft: 1876 corp: 44/216Kb lim: 10240 exec/s: 0 rss: 51Mb L: 177/10240 MS: 4 InsertRepeatedBytes-ChangeBinInt-CMP-CopyPart- DE: "\377\377\377\000"-
+#214	NEW    cov: 1157 ft: 1877 corp: 45/221Kb lim: 10240 exec/s: 0 rss: 51Mb L: 5740/10240 MS: 3 EraseBytes-PersAutoDict-PersAutoDict- DE: "Mac OS X xattr"-"\305\260\336\000"-
+#215	NEW    cov: 1159 ft: 1879 corp: 46/230Kb lim: 10240 exec/s: 0 rss: 52Mb L: 8701/10240 MS: 1 ChangeBit-
+#228	NEW    cov: 1160 ft: 1882 corp: 47/240Kb lim: 10240 exec/s: 0 rss: 52Mb L: 10105/10240 MS: 3 CopyPart-ChangeBinInt-PersAutoDict- DE: "atime="-
+#234	NEW    cov: 1160 ft: 1884 corp: 48/249Kb lim: 10240 exec/s: 0 rss: 53Mb L: 9735/10240 MS: 1 CopyPart-
+#241	NEW    cov: 1168 ft: 1892 corp: 49/249Kb lim: 10240 exec/s: 0 rss: 54Mb L: 124/10240 MS: 2 ChangeBit-ManualDict- DE: "RHT.security.selinux="-
+#245	NEW    cov: 1169 ft: 1893 corp: 50/259Kb lim: 10240 exec/s: 0 rss: 54Mb L: 9975/10240 MS: 4 InsertRepeatedBytes-ChangeByte-PersAutoDict-ManualDict- DE: "Mac OS X xattr"-"atime="-
+#268	NEW    cov: 1169 ft: 1894 corp: 51/263Kb lim: 10240 exec/s: 0 rss: 56Mb L: 3934/10240 MS: 3 ChangeBinInt-InsertRepeatedBytes-InsertRepeatedBytes-
+#330	NEW    cov: 1169 ft: 1895 corp: 52/271Kb lim: 10240 exec/s: 0 rss: 58Mb L: 8166/10240 MS: 2 CopyPart-InsertRepeatedBytes-
+#341	NEW    cov: 1169 ft: 1896 corp: 53/271Kb lim: 10240 exec/s: 0 rss: 58Mb L: 104/10240 MS: 1 CrossOver-
+#356	NEW    cov: 1169 ft: 1898 corp: 54/277Kb lim: 10240 exec/s: 0 rss: 59Mb L: 6219/10240 MS: 5 CrossOver-ManualDict-InsertRepeatedBytes-ChangeBit-EraseBytes- DE: "GNU.sparse.minor="-
+#371	NEW    cov: 1170 ft: 1899 corp: 55/277Kb lim: 10240 exec/s: 0 rss: 59Mb L: 75/10240 MS: 5 PersAutoDict-ChangeBit-CMP-EraseBytes-PersAutoDict- DE: "GNU.sparse.minor="-"\001\000\000\000\000\000\000\200"-"\001!L\030"-
+#387	NEW    cov: 1170 ft: 1915 corp: 56/277Kb lim: 10240 exec/s: 0 rss: 60Mb L: 87/10240 MS: 1 ChangeByte-
+#397	NEW    cov: 1171 ft: 1916 corp: 57/281Kb lim: 10240 exec/s: 0 rss: 60Mb L: 3443/10240 MS: 5 PersAutoDict-ShuffleBytes-EraseBytes-CrossOver-CrossOver- DE: "Mac OS X xattr"-
+#403	NEW    cov: 1171 ft: 1918 corp: 58/281Kb lim: 10240 exec/s: 0 rss: 60Mb L: 104/10240 MS: 1 ManualDict- DE: "Mac OS X xattr"-
+#443	REDUCE cov: 1171 ft: 1919 corp: 59/283Kb lim: 10240 exec/s: 0 rss: 63Mb L: 2499/10240 MS: 5 PersAutoDict-ChangeBinInt-ManualDict-ChangeBit-EraseBytes- DE: "RHT.security.selinux="-"g"-
+#465	REDUCE cov: 1171 ft: 1919 corp: 59/283Kb lim: 10240 exec/s: 0 rss: 64Mb L: 165/10240 MS: 2 InsertRepeatedBytes-EraseBytes-
+#496	REDUCE cov: 1171 ft: 1919 corp: 59/283Kb lim: 10240 exec/s: 0 rss: 65Mb L: 199/10240 MS: 1 EraseBytes-
+#514	REDUCE cov: 1171 ft: 1919 corp: 59/282Kb lim: 10240 exec/s: 0 rss: 67Mb L: 6902/10240 MS: 3 ManualDict-EraseBytes-CMP- DE: "00"-"CP932"-
+#544	REDUCE cov: 1171 ft: 1920 corp: 60/283Kb lim: 10240 exec/s: 0 rss: 68Mb L: 1272/10240 MS: 5 EraseBytes-EraseBytes-PersAutoDict-EraseBytes-ManualDict- DE: "g"-"00"-
+#554	NEW    cov: 1171 ft: 1921 corp: 61/293Kb lim: 10240 exec/s: 0 rss: 68Mb L: 10104/10240 MS: 5 ChangeBit-ChangeBinInt-CrossOver-CMP-InsertByte- DE: "\377\377\377\377\377\377\377\007"-
+#560	NEW    cov: 1171 ft: 1923 corp: 62/293Kb lim: 10240 exec/s: 0 rss: 68Mb L: 110/10240 MS: 1 PersAutoDict- DE: "atime="-
+#586	NEW    cov: 1174 ft: 1930 corp: 63/293Kb lim: 10240 exec/s: 0 rss: 69Mb L: 44/10240 MS: 1 EraseBytes-
+#599	NEW    cov: 1184 ft: 1955 corp: 64/293Kb lim: 10240 exec/s: 0 rss: 69Mb L: 67/10240 MS: 3 ChangeASCIIInt-CopyPart-CopyPart-
+#603	REDUCE cov: 1184 ft: 1955 corp: 64/289Kb lim: 10240 exec/s: 0 rss: 70Mb L: 4350/10240 MS: 4 ChangeBinInt-PersAutoDict-ChangeBinInt-EraseBytes- DE: "atime="-
+#607	REDUCE cov: 1184 ft: 1955 corp: 64/287Kb lim: 10240 exec/s: 0 rss: 70Mb L: 2715/10240 MS: 4 ChangeBinInt-ChangeBinInt-EraseBytes-CMP- DE: "\211LZO\000\015\012\032\012"-
+#633	REDUCE cov: 1184 ft: 1955 corp: 64/283Kb lim: 10240 exec/s: 0 rss: 71Mb L: 1960/10240 MS: 1 CrossOver-
+#654	NEW    cov: 1184 ft: 1959 corp: 65/288Kb lim: 10240 exec/s: 0 rss: 72Mb L: 4357/10240 MS: 1 CopyPart-
+#669	REDUCE cov: 1184 ft: 1959 corp: 65/287Kb lim: 10240 exec/s: 0 rss: 72Mb L: 3756/10240 MS: 5 CrossOver-ChangeBinInt-ChangeByte-EraseBytes-PersAutoDict- DE: "\377\377\377\377\377\377\377?"-
+#686	NEW    cov: 1184 ft: 1960 corp: 66/289Kb lim: 10240 exec/s: 0 rss: 72Mb L: 2225/10240 MS: 2 ChangeByte-CrossOver-
+#715	REDUCE cov: 1184 ft: 1960 corp: 66/286Kb lim: 10240 exec/s: 0 rss: 73Mb L: 5935/10240 MS: 4 ShuffleBytes-CopyPart-CrossOver-InsertByte-
+#721	NEW    cov: 1185 ft: 1962 corp: 67/290Kb lim: 10240 exec/s: 0 rss: 73Mb L: 3539/10240 MS: 1 PersAutoDict- DE: "0ust"-
+#751	NEW    cov: 1186 ft: 1963 corp: 68/290Kb lim: 10240 exec/s: 0 rss: 75Mb L: 92/10240 MS: 5 ChangeBinInt-ChangeBit-PersAutoDict-ChangeByte-CMP- DE: "\003\000"-"BZh"-
+#757	NEW    cov: 1186 ft: 1974 corp: 69/290Kb lim: 10240 exec/s: 0 rss: 75Mb L: 174/10240 MS: 1 ChangeByte-
+#758	NEW    cov: 1186 ft: 1978 corp: 70/290Kb lim: 10240 exec/s: 0 rss: 75Mb L: 26/10240 MS: 1 EraseBytes-
+#765	NEW    cov: 1186 ft: 1979 corp: 71/290Kb lim: 10240 exec/s: 0 rss: 75Mb L: 152/10240 MS: 2 PersAutoDict-ManualDict- DE: "\377\377\377\377\377\377\377?"-"GNU.sparse.realsize="-
+#767	NEW    cov: 1186 ft: 1981 corp: 72/292Kb lim: 10240 exec/s: 0 rss: 75Mb L: 2091/10240 MS: 2 CrossOver-InsertByte-
+#786	REDUCE cov: 1186 ft: 1981 corp: 72/290Kb lim: 10240 exec/s: 0 rss: 77Mb L: 5151/10240 MS: 4 ChangeBit-EraseBytes-PersAutoDict-EraseBytes- DE: "RHT.security.selinux="-
+#842	NEW    cov: 1186 ft: 1984 corp: 73/290Kb lim: 10240 exec/s: 0 rss: 79Mb L: 67/10240 MS: 1 EraseBytes-
+#856	NEW    cov: 1186 ft: 1985 corp: 74/298Kb lim: 10240 exec/s: 0 rss: 79Mb L: 8474/10240 MS: 4 InsertRepeatedBytes-ChangeBinInt-InsertByte-ManualDict- DE: "comment="-
+#874	NEW    cov: 1186 ft: 1986 corp: 75/298Kb lim: 10240 exec/s: 0 rss: 80Mb L: 164/10240 MS: 3 CMP-EraseBytes-InsertRepeatedBytes- DE: "s\000\000\000\000\000\000\000"-
+#888	REDUCE cov: 1186 ft: 1986 corp: 75/298Kb lim: 10240 exec/s: 0 rss: 81Mb L: 2177/10240 MS: 4 InsertByte-CMP-ShuffleBytes-EraseBytes- DE: "\014\000\000\000\000\000\000\000"-
+#900	NEW    cov: 1186 ft: 1988 corp: 76/298Kb lim: 10240 exec/s: 0 rss: 81Mb L: 104/10240 MS: 2 ChangeBit-ManualDict- DE: "Mac OS X xattr"-
+#921	NEW    cov: 1187 ft: 1989 corp: 77/300Kb lim: 10240 exec/s: 0 rss: 82Mb L: 1793/10240 MS: 1 CrossOver-
+#938	NEW    cov: 1188 ft: 1990 corp: 78/310Kb lim: 10240 exec/s: 0 rss: 82Mb L: 10116/10240 MS: 2 CMP-CMP- DE: "LZIP"-"\001\000\000\000\000\000\000@"-
+#944	NEW    cov: 1188 ft: 1992 corp: 79/310Kb lim: 10240 exec/s: 0 rss: 82Mb L: 93/10240 MS: 1 InsertByte-
+#963	NEW    cov: 1188 ft: 1993 corp: 80/310Kb lim: 10240 exec/s: 0 rss: 83Mb L: 108/10240 MS: 4 EraseBytes-ManualDict-ShuffleBytes-ManualDict- DE: "GNU.sparse.name="-"GNU.sparse.major="-
+#979	NEW    cov: 1190 ft: 1996 corp: 81/310Kb lim: 10240 exec/s: 0 rss: 84Mb L: 70/10240 MS: 1 EraseBytes-
+#980	NEW    cov: 1190 ft: 1997 corp: 82/310Kb lim: 10240 exec/s: 0 rss: 84Mb L: 67/10240 MS: 1 ChangeBinInt-
+#984	NEW    cov: 1190 ft: 1998 corp: 83/310Kb lim: 10240 exec/s: 0 rss: 84Mb L: 87/10240 MS: 4 ShuffleBytes-ChangeByte-PersAutoDict-ManualDict- DE: "compat-2x"-"ustar  \000"-
+#992	REDUCE cov: 1190 ft: 1998 corp: 83/310Kb lim: 10240 exec/s: 0 rss: 85Mb L: 840/10240 MS: 3 InsertByte-InsertRepeatedBytes-EraseBytes-
+#994	REDUCE cov: 1191 ft: 1999 corp: 84/312Kb lim: 10240 exec/s: 0 rss: 85Mb L: 2222/10240 MS: 2 CopyPart-EraseBytes-
+#1038	NEW    cov: 1194 ft: 2002 corp: 85/314Kb lim: 10240 exec/s: 0 rss: 87Mb L: 1780/10240 MS: 4 CrossOver-ChangeBit-ChangeASCIIInt-CopyPart-
+#1055	NEW    cov: 1194 ft: 2014 corp: 86/314Kb lim: 10240 exec/s: 0 rss: 87Mb L: 102/10240 MS: 2 CopyPart-CopyPart-
+#1057	REDUCE cov: 1194 ft: 2014 corp: 86/314Kb lim: 10240 exec/s: 0 rss: 87Mb L: 65/10240 MS: 2 InsertByte-EraseBytes-
+#1080	NEW    cov: 1194 ft: 2015 corp: 87/323Kb lim: 10240 exec/s: 0 rss: 88Mb L: 9758/10240 MS: 3 CMP-ManualDict-PersAutoDict- DE: "WARC/"-"LIBARCHIVE.xattr."-"mtime="-
+	NEW_FUNC[1/1]: 0x5d99ef8b5ff0 in bid_keycmp _agent_work/build/./libarchive/libarchive/archive_read_support_format_mtree.c:386
+#1084	NEW    cov: 1201 ft: 2022 corp: 88/324Kb lim: 10240 exec/s: 0 rss: 88Mb L: 245/10240 MS: 4 ShuffleBytes-ShuffleBytes-ChangeBinInt-CopyPart-
+#1104	REDUCE cov: 1201 ft: 2022 corp: 88/323Kb lim: 10240 exec/s: 0 rss: 89Mb L: 2311/10240 MS: 5 EraseBytes-ChangeBit-PersAutoDict-CopyPart-InsertByte- DE: "GNU.sparse.realsize="-
+#1114	NEW    cov: 1201 ft: 2023 corp: 89/330Kb lim: 10240 exec/s: 0 rss: 90Mb L: 7405/10240 MS: 5 CopyPart-ShuffleBytes-ChangeBit-InsertRepeatedBytes-PersAutoDict- DE: "\014\000\000\000\000\000\000\000"-
+#1128	NEW    cov: 1201 ft: 2024 corp: 90/330Kb lim: 10240 exec/s: 0 rss: 90Mb L: 208/10240 MS: 4 ChangeByte-ChangeByte-InsertByte-InsertRepeatedBytes-
+#1131	NEW    cov: 1201 ft: 2026 corp: 91/330Kb lim: 10240 exec/s: 0 rss: 90Mb L: 139/10240 MS: 3 InsertRepeatedBytes-ManualDict-CopyPart- DE: "ustar  \000"-
+#1147	NEW    cov: 1201 ft: 2027 corp: 92/330Kb lim: 10240 exec/s: 0 rss: 90Mb L: 256/10240 MS: 1 CrossOver-
+#1157	NEW    cov: 1201 ft: 2028 corp: 93/330Kb lim: 10240 exec/s: 0 rss: 90Mb L: 45/10240 MS: 5 ChangeByte-EraseBytes-ManualDict-InsertByte-EraseBytes- DE: "LIBARCHIVE.creationtime="-
+#1167	NEW    cov: 1201 ft: 2029 corp: 94/331Kb lim: 10240 exec/s: 0 rss: 90Mb L: 177/10240 MS: 5 InsertRepeatedBytes-InsertByte-CopyPart-ManualDict-EraseBytes- DE: "g"-
+#1190	NEW    cov: 1201 ft: 2030 corp: 95/332Kb lim: 10240 exec/s: 0 rss: 92Mb L: 979/10240 MS: 3 CrossOver-CMP-CrossOver- DE: "\376/\265("-
+#1194	REDUCE cov: 1201 ft: 2030 corp: 95/332Kb lim: 10240 exec/s: 0 rss: 92Mb L: 64/10240 MS: 4 ChangeByte-ShuffleBytes-ChangeByte-EraseBytes-
+#1196	NEW    cov: 1201 ft: 2042 corp: 96/342Kb lim: 10240 exec/s: 0 rss: 93Mb L: 10240/10240 MS: 2 ChangeBinInt-ChangeByte-
+#1225	NEW    cov: 1203 ft: 2046 corp: 97/342Kb lim: 10240 exec/s: 0 rss: 94Mb L: 53/10240 MS: 4 ManualDict-ManualDict-ChangeASCIIInt-EraseBytes- DE: "GNU.sparse.major="-"mac-ext"-
+#1269	REDUCE cov: 1203 ft: 2049 corp: 98/342Kb lim: 10240 exec/s: 0 rss: 95Mb L: 80/10240 MS: 4 ShuffleBytes-PersAutoDict-ChangeByte-InsertByte- DE: "Mac OS X xattr"-
+#1275	NEW    cov: 1203 ft: 2054 corp: 99/348Kb lim: 10240 exec/s: 0 rss: 95Mb L: 6623/10240 MS: 1 EraseBytes-
+#1289	NEW    cov: 1203 ft: 2055 corp: 100/349Kb lim: 10240 exec/s: 0 rss: 95Mb L: 438/10240 MS: 4 ChangeASCIIInt-ChangeByte-CrossOver-CopyPart-
+#1352	REDUCE cov: 1203 ft: 2055 corp: 100/345Kb lim: 10240 exec/s: 0 rss: 98Mb L: 6419/10240 MS: 3 InsertRepeatedBytes-EraseBytes-CrossOver-
+#1363	NEW    cov: 1203 ft: 2058 corp: 101/345Kb lim: 10240 exec/s: 0 rss: 99Mb L: 29/10240 MS: 1 EraseBytes-
+#1367	NEW    cov: 1204 ft: 2059 corp: 102/345Kb lim: 10240 exec/s: 0 rss: 99Mb L: 261/10240 MS: 4 PersAutoDict-ChangeBit-ChangeBit-CrossOver- DE: "LIBARCHIVE.xattr."-
+#1380	REDUCE cov: 1204 ft: 2059 corp: 102/344Kb lim: 10240 exec/s: 0 rss: 100Mb L: 2364/10240 MS: 3 CMP-InsertByte-EraseBytes- DE: "070701"-
+#1394	NEW    cov: 1204 ft: 2061 corp: 103/344Kb lim: 10240 exec/s: 0 rss: 100Mb L: 483/10240 MS: 4 ChangeBit-EraseBytes-ChangeBit-CrossOver-
+#1395	NEW    cov: 1204 ft: 2063 corp: 104/344Kb lim: 10240 exec/s: 0 rss: 100Mb L: 73/10240 MS: 1 PersAutoDict- DE: "atime="-
+#1436	REDUCE cov: 1204 ft: 2063 corp: 104/344Kb lim: 10240 exec/s: 0 rss: 102Mb L: 225/10240 MS: 1 EraseBytes-
+#1439	NEW    cov: 1204 ft: 2064 corp: 105/344Kb lim: 10240 exec/s: 0 rss: 102Mb L: 72/10240 MS: 3 InsertByte-EraseBytes-InsertByte-
+#1456	NEW    cov: 1204 ft: 2066 corp: 106/345Kb lim: 10240 exec/s: 0 rss: 102Mb L: 566/10240 MS: 2 ChangeASCIIInt-CopyPart-
+#1479	NEW    cov: 1204 ft: 2069 corp: 107/345Kb lim: 10240 exec/s: 0 rss: 103Mb L: 321/10240 MS: 3 InsertRepeatedBytes-CopyPart-InsertRepeatedBytes-
+#1495	NEW    cov: 1204 ft: 2070 corp: 108/345Kb lim: 10240 exec/s: 0 rss: 103Mb L: 111/10240 MS: 1 PersAutoDict- DE: "\211LZO\000\015\012\032\012"-
+#1517	REDUCE cov: 1204 ft: 2070 corp: 108/345Kb lim: 10240 exec/s: 0 rss: 104Mb L: 1836/10240 MS: 2 ChangeBinInt-EraseBytes-
+#1582	REDUCE cov: 1204 ft: 2070 corp: 108/342Kb lim: 10240 exec/s: 0 rss: 106Mb L: 5369/10240 MS: 5 CopyPart-InsertRepeatedBytes-ShuffleBytes-CopyPart-EraseBytes-
+#1583	NEW    cov: 1204 ft: 2071 corp: 109/342Kb lim: 10240 exec/s: 0 rss: 106Mb L: 151/10240 MS: 1 InsertRepeatedBytes-
+#1645	REDUCE cov: 1204 ft: 2071 corp: 109/342Kb lim: 10240 exec/s: 0 rss: 108Mb L: 456/10240 MS: 2 ManualDict-EraseBytes- DE: "00000000000"-
+#1648	REDUCE cov: 1204 ft: 2071 corp: 109/341Kb lim: 10240 exec/s: 0 rss: 108Mb L: 9465/10240 MS: 3 EraseBytes-CopyPart-InsertRepeatedBytes-
+#1695	NEW    cov: 1204 ft: 2072 corp: 110/342Kb lim: 10240 exec/s: 0 rss: 109Mb L: 172/10240 MS: 2 ManualDict-InsertRepeatedBytes- DE: "GNU.sparse.name="-
+#1711	REDUCE cov: 1204 ft: 2072 corp: 110/340Kb lim: 10240 exec/s: 0 rss: 110Mb L: 2713/10240 MS: 1 EraseBytes-
+#1716	NEW    cov: 1204 ft: 2073 corp: 111/348Kb lim: 10240 exec/s: 0 rss: 110Mb L: 8679/10240 MS: 5 CrossOver-ChangeASCIIInt-CopyPart-ChangeByte-EraseBytes-
+#1813	REDUCE cov: 1204 ft: 2074 corp: 112/348Kb lim: 10240 exec/s: 0 rss: 113Mb L: 65/10240 MS: 2 ChangeBinInt-InsertByte-
+#1854	NEW    cov: 1204 ft: 2075 corp: 113/353Kb lim: 10240 exec/s: 0 rss: 115Mb L: 5057/10240 MS: 1 CrossOver-
+#1886	NEW    cov: 1204 ft: 2076 corp: 114/360Kb lim: 10240 exec/s: 0 rss: 116Mb L: 7179/10240 MS: 2 EraseBytes-CMP- DE: "\001\000\360\003"-
+#1907	NEW    cov: 1205 ft: 2077 corp: 115/361Kb lim: 10240 exec/s: 0 rss: 117Mb L: 80/10240 MS: 1 ChangeByte-
+#1946	NEW    cov: 1205 ft: 2079 corp: 116/361Kb lim: 10240 exec/s: 0 rss: 118Mb L: 31/10240 MS: 4 InsertByte-CMP-ShuffleBytes-InsertByte- DE: "?\000\000\000\000\000\000\000"-
+#2025	NEW    cov: 1205 ft: 2080 corp: 117/361Kb lim: 10240 exec/s: 0 rss: 120Mb L: 305/10240 MS: 4 ManualDict-ChangeBinInt-CrossOver-InsertRepeatedBytes- DE: "L"-
+#2077	NEW    cov: 1206 ft: 2082 corp: 118/361Kb lim: 10240 exec/s: 0 rss: 122Mb L: 57/10240 MS: 2 ChangeBinInt-EraseBytes-
+#2080	NEW    cov: 1206 ft: 2083 corp: 119/361Kb lim: 10240 exec/s: 0 rss: 122Mb L: 68/10240 MS: 3 ChangeByte-ChangeBinInt-EraseBytes-
+#2081	NEW    cov: 1206 ft: 2085 corp: 120/361Kb lim: 10240 exec/s: 0 rss: 122Mb L: 29/10240 MS: 1 ManualDict- DE: "RHT.security.selinux="-
+#2111	REDUCE cov: 1206 ft: 2085 corp: 120/361Kb lim: 10240 exec/s: 0 rss: 123Mb L: 247/10240 MS: 5 EraseBytes-CopyPart-InsertByte-ChangeASCIIInt-CMP- DE: "\036\000\000\000\000\000\000\000"-
+#2223	NEW    cov: 1206 ft: 2087 corp: 121/361Kb lim: 10240 exec/s: 0 rss: 129Mb L: 348/10240 MS: 2 CopyPart-PersAutoDict- DE: "\211LZO\000\015\012\032\012"-
+#2253	NEW    cov: 1206 ft: 2088 corp: 122/362Kb lim: 10240 exec/s: 0 rss: 130Mb L: 605/10240 MS: 5 EraseBytes-ChangeBinInt-ChangeByte-ShuffleBytes-EraseBytes-
+#2269	REDUCE cov: 1206 ft: 2090 corp: 123/362Kb lim: 10240 exec/s: 0 rss: 130Mb L: 161/10240 MS: 1 InsertRepeatedBytes-
+#2291	NEW    cov: 1209 ft: 2093 corp: 124/362Kb lim: 10240 exec/s: 0 rss: 132Mb L: 104/10240 MS: 2 InsertByte-ChangeByte-
+#2472	NEW    cov: 1209 ft: 2095 corp: 125/363Kb lim: 10240 exec/s: 0 rss: 138Mb L: 712/10240 MS: 1 CrossOver-
+#2511	NEW    cov: 1213 ft: 2099 corp: 126/363Kb lim: 10240 exec/s: 0 rss: 139Mb L: 31/10240 MS: 4 ManualDict-ChangeBinInt-ChangeBit-ChangeBinInt- DE: "GNU.sparse.size="-
+#2529	REDUCE cov: 1213 ft: 2099 corp: 126/363Kb lim: 10240 exec/s: 0 rss: 139Mb L: 51/10240 MS: 3 CopyPart-ChangeBinInt-EraseBytes-
+#2537	NEW    cov: 1213 ft: 2101 corp: 127/363Kb lim: 10240 exec/s: 0 rss: 140Mb L: 175/10240 MS: 3 InsertByte-ChangeByte-ChangeBit-
+#2577	NEW    cov: 1213 ft: 2102 corp: 128/363Kb lim: 10240 exec/s: 0 rss: 142Mb L: 189/10240 MS: 5 ChangeASCIIInt-ChangeByte-CMP-InsertRepeatedBytes-InsertByte- DE: "\177ELF"-
+#2602	REDUCE cov: 1213 ft: 2103 corp: 129/365Kb lim: 10240 exec/s: 0 rss: 142Mb L: 1706/10240 MS: 5 ChangeBinInt-InsertByte-ChangeByte-EraseBytes-CrossOver-
+#2608	REDUCE cov: 1213 ft: 2103 corp: 129/365Kb lim: 10240 exec/s: 0 rss: 143Mb L: 53/10240 MS: 1 EraseBytes-
+#2622	NEW    cov: 1213 ft: 2104 corp: 130/365Kb lim: 10240 exec/s: 0 rss: 144Mb L: 124/10240 MS: 4 ManualDict-ChangeBinInt-ChangeBit-CrossOver- DE: "LIBARCHIVE.secureflags="-
+#2660	NEW    cov: 1213 ft: 2106 corp: 131/365Kb lim: 10240 exec/s: 0 rss: 146Mb L: 31/10240 MS: 3 ManualDict-CopyPart-ChangeBinInt- DE: "ustar  \000"-
+#2696	REDUCE cov: 1213 ft: 2106 corp: 131/365Kb lim: 10240 exec/s: 0 rss: 148Mb L: 43/10240 MS: 1 EraseBytes-
+#2757	NEW    cov: 1213 ft: 2107 corp: 132/373Kb lim: 10240 exec/s: 0 rss: 151Mb L: 8703/10240 MS: 1 CMP- DE: "\377\007"-
+#2770	NEW    cov: 1213 ft: 2108 corp: 133/375Kb lim: 10240 exec/s: 0 rss: 151Mb L: 1949/10240 MS: 3 EraseBytes-ChangeBinInt-CrossOver-
+#2908	REDUCE cov: 1213 ft: 2108 corp: 133/374Kb lim: 10240 exec/s: 0 rss: 156Mb L: 1354/10240 MS: 3 EraseBytes-ChangeBit-InsertByte-
+#2927	REDUCE cov: 1213 ft: 2108 corp: 133/372Kb lim: 10240 exec/s: 0 rss: 156Mb L: 2873/10240 MS: 4 CrossOver-InsertByte-ChangeByte-EraseBytes-
+#2940	NEW    cov: 1214 ft: 2110 corp: 134/372Kb lim: 10240 exec/s: 0 rss: 156Mb L: 103/10240 MS: 3 PersAutoDict-InsertByte-EraseBytes- DE: "\014\000\000\000\000\000\000\000"-
+#2961	REDUCE cov: 1214 ft: 2110 corp: 134/372Kb lim: 10240 exec/s: 0 rss: 157Mb L: 340/10240 MS: 1 EraseBytes-
+#2972	REDUCE cov: 1214 ft: 2110 corp: 134/368Kb lim: 10240 exec/s: 0 rss: 157Mb L: 4295/10240 MS: 1 EraseBytes-
+#3013	NEW    cov: 1214 ft: 2111 corp: 135/370Kb lim: 10240 exec/s: 0 rss: 159Mb L: 2296/10240 MS: 1 CrossOver-
+#3022	NEW    cov: 1215 ft: 2112 corp: 136/371Kb lim: 10240 exec/s: 0 rss: 160Mb L: 175/10240 MS: 4 ChangeBit-ChangeByte-ChangeBinInt-ChangeBinInt-
+	NEW_FUNC[1/1]: 0x5d99ef8525a0 in archive_entry_set_atime _agent_work/build/./libarchive/libarchive/archive_entry.c:1087
+#3024	NEW    cov: 1221 ft: 2121 corp: 137/371Kb lim: 10240 exec/s: 0 rss: 160Mb L: 200/10240 MS: 2 ShuffleBytes-PersAutoDict- DE: "00000000000"-
+#3093	REDUCE cov: 1221 ft: 2121 corp: 137/371Kb lim: 10240 exec/s: 0 rss: 163Mb L: 29/10240 MS: 4 PersAutoDict-PersAutoDict-CopyPart-EraseBytes- DE: "g"-"CP932"-
+#3143	REDUCE cov: 1221 ft: 2121 corp: 137/369Kb lim: 10240 exec/s: 0 rss: 165Mb L: 5245/10240 MS: 5 ChangeASCIIInt-ChangeASCIIInt-ChangeByte-ChangeByte-EraseBytes-
+#3163	REDUCE cov: 1221 ft: 2122 corp: 138/369Kb lim: 10240 exec/s: 0 rss: 166Mb L: 31/10240 MS: 5 InsertByte-CopyPart-InsertByte-ChangeBinInt-ChangeBinInt-
+#3164	NEW    cov: 1221 ft: 2123 corp: 139/369Kb lim: 10240 exec/s: 0 rss: 166Mb L: 88/10240 MS: 1 PersAutoDict- DE: "\377\377\377\377\377\377\377\007"-
+#3172	NEW    cov: 1223 ft: 2126 corp: 140/369Kb lim: 10240 exec/s: 0 rss: 166Mb L: 92/10240 MS: 3 ManualDict-ChangeBinInt-ManualDict- DE: "Mac OS X xattr"-"00000000000"-
+#3198	NEW    cov: 1223 ft: 2127 corp: 141/376Kb lim: 10240 exec/s: 0 rss: 167Mb L: 7203/10240 MS: 1 PersAutoDict- DE: "LIBARCHIVE.creationtime="-
+#3212	NEW    cov: 1223 ft: 2128 corp: 142/378Kb lim: 10240 exec/s: 0 rss: 168Mb L: 1781/10240 MS: 4 InsertByte-ChangeBit-ChangeBinInt-PersAutoDict- DE: "\001\000\360\003"-
+#3228	REDUCE cov: 1223 ft: 2128 corp: 142/378Kb lim: 10240 exec/s: 0 rss: 169Mb L: 187/10240 MS: 1 EraseBytes-
+#3248	NEW    cov: 1224 ft: 2129 corp: 143/378Kb lim: 10240 exec/s: 0 rss: 171Mb L: 100/10240 MS: 5 InsertByte-CMP-CrossOver-EraseBytes-InsertByte- DE: "\001\010"-
+#3285	NEW    cov: 1225 ft: 2130 corp: 144/378Kb lim: 10240 exec/s: 0 rss: 173Mb L: 97/10240 MS: 2 ChangeByte-CMP- DE: "gnu_"-
+#3290	REDUCE cov: 1225 ft: 2130 corp: 144/377Kb lim: 10240 exec/s: 0 rss: 173Mb L: 1309/10240 MS: 5 EraseBytes-InsertByte-ChangeByte-ChangeByte-InsertRepeatedBytes-
+	NEW_FUNC[1/1]: 0x5d99ef8529e0 in archive_entry_set_ctime _agent_work/build/./libarchive/libarchive/archive_entry.c:1121
+#3422	REDUCE cov: 1228 ft: 2133 corp: 145/378Kb lim: 10240 exec/s: 0 rss: 177Mb L: 253/10240 MS: 2 CopyPart-CrossOver-
+#3434	NEW    cov: 1228 ft: 2139 corp: 146/378Kb lim: 10240 exec/s: 0 rss: 178Mb L: 127/10240 MS: 2 ShuffleBytes-EraseBytes-
+#3470	REDUCE cov: 1228 ft: 2140 corp: 147/379Kb lim: 10240 exec/s: 0 rss: 181Mb L: 1358/10240 MS: 1 InsertRepeatedBytes-
+#3491	REDUCE cov: 1228 ft: 2140 corp: 147/378Kb lim: 10240 exec/s: 0 rss: 181Mb L: 1166/10240 MS: 1 EraseBytes-
+#3512	NEW    cov: 1228 ft: 2142 corp: 148/378Kb lim: 10240 exec/s: 0 rss: 182Mb L: 19/10240 MS: 1 CrossOver-
+#3594	REDUCE cov: 1228 ft: 2142 corp: 148/378Kb lim: 10240 exec/s: 0 rss: 184Mb L: 161/10240 MS: 2 ManualDict-EraseBytes- DE: "mtime="-
+#3648	REDUCE cov: 1228 ft: 2142 corp: 148/378Kb lim: 10240 exec/s: 0 rss: 186Mb L: 1431/10240 MS: 4 ChangeByte-ChangeBinInt-CrossOver-EraseBytes-
+#3683	NEW    cov: 1228 ft: 2154 corp: 149/378Kb lim: 10240 exec/s: 0 rss: 188Mb L: 18/10240 MS: 5 InsertByte-ChangeByte-ShuffleBytes-PersAutoDict-EraseBytes- DE: "GNU.sparse.major="-
+#3726	NEW    cov: 1228 ft: 2158 corp: 150/378Kb lim: 10240 exec/s: 0 rss: 190Mb L: 200/10240 MS: 3 ChangeByte-ShuffleBytes-InsertRepeatedBytes-
+#3745	REDUCE cov: 1228 ft: 2158 corp: 150/378Kb lim: 10240 exec/s: 0 rss: 191Mb L: 846/10240 MS: 4 ShuffleBytes-PersAutoDict-CopyPart-EraseBytes- DE: "070701"-
+#3777	NEW    cov: 1228 ft: 2168 corp: 151/378Kb lim: 10240 exec/s: 0 rss: 192Mb L: 27/10240 MS: 2 ChangeBit-InsertByte-
+#3791	REDUCE cov: 1228 ft: 2168 corp: 151/378Kb lim: 10240 exec/s: 0 rss: 192Mb L: 50/10240 MS: 4 ShuffleBytes-CMP-ManualDict-EraseBytes- DE: "\000\000\000\000"-"GNU.sparse.numblocks="-
+#3819	REDUCE cov: 1228 ft: 2168 corp: 151/378Kb lim: 10240 exec/s: 0 rss: 193Mb L: 43/10240 MS: 3 ChangeBinInt-ChangeBinInt-EraseBytes-
+#3826	NEW    cov: 1229 ft: 2170 corp: 152/378Kb lim: 10240 exec/s: 0 rss: 193Mb L: 57/10240 MS: 2 ChangeByte-PersAutoDict- DE: "GNU.sparse.size="-
+#3900	REDUCE cov: 1229 ft: 2171 corp: 153/378Kb lim: 10240 exec/s: 0 rss: 197Mb L: 29/10240 MS: 4 CMP-ShuffleBytes-PersAutoDict-EraseBytes- DE: "070701"-"\177ELF"-
+#3908	REDUCE cov: 1229 ft: 2171 corp: 153/376Kb lim: 10240 exec/s: 0 rss: 197Mb L: 7803/10240 MS: 3 CrossOver-ChangeBit-EraseBytes-
+#3952	REDUCE cov: 1229 ft: 2173 corp: 154/385Kb lim: 10240 exec/s: 0 rss: 199Mb L: 9637/10240 MS: 4 InsertRepeatedBytes-ManualDict-ManualDict-CopyPart- DE: "SCHILY.acl.default="-"K"-
+#4008	NEW    cov: 1230 ft: 2174 corp: 155/391Kb lim: 10240 exec/s: 0 rss: 200Mb L: 6219/10240 MS: 1 PersAutoDict- DE: "CP932"-
+#4125	REDUCE cov: 1230 ft: 2174 corp: 155/390Kb lim: 10240 exec/s: 0 rss: 203Mb L: 6838/10240 MS: 2 PersAutoDict-EraseBytes- DE: "ustar  \000"-
+#4184	NEW    cov: 1230 ft: 2176 corp: 156/390Kb lim: 10240 exec/s: 0 rss: 204Mb L: 356/10240 MS: 4 InsertByte-ChangeBinInt-InsertByte-PersAutoDict- DE: "070701"-
+#4220	REDUCE cov: 1230 ft: 2176 corp: 156/390Kb lim: 10240 exec/s: 0 rss: 205Mb L: 96/10240 MS: 1 EraseBytes-
+#4266	REDUCE cov: 1230 ft: 2176 corp: 156/390Kb lim: 10240 exec/s: 0 rss: 207Mb L: 1127/10240 MS: 1 EraseBytes-
+#4286	NEW    cov: 1231 ft: 2177 corp: 157/390Kb lim: 10240 exec/s: 0 rss: 207Mb L: 172/10240 MS: 5 ChangeBit-PersAutoDict-ChangeBit-PersAutoDict-PersAutoDict- DE: "\377\377\377\000"-"\003\000"-"\377\377\377\377\377\377\377\007"-
+#4335	REDUCE cov: 1231 ft: 2177 corp: 157/390Kb lim: 10240 exec/s: 0 rss: 209Mb L: 147/10240 MS: 4 ShuffleBytes-CopyPart-EraseBytes-InsertRepeatedBytes-
+#4378	NEW    cov: 1231 ft: 2178 corp: 158/390Kb lim: 10240 exec/s: 0 rss: 211Mb L: 164/10240 MS: 3 CMP-ChangeByte-ChangeBinInt- DE: "LZIP"-
+#4415	NEW    cov: 1232 ft: 2179 corp: 159/390Kb lim: 10240 exec/s: 0 rss: 213Mb L: 54/10240 MS: 2 ChangeBinInt-EraseBytes-
+#4423	NEW    cov: 1232 ft: 2198 corp: 160/390Kb lim: 10240 exec/s: 0 rss: 214Mb L: 38/10240 MS: 3 EraseBytes-CopyPart-CopyPart-
+#4462	REDUCE cov: 1232 ft: 2198 corp: 160/390Kb lim: 10240 exec/s: 0 rss: 215Mb L: 427/10240 MS: 4 ShuffleBytes-ManualDict-PersAutoDict-EraseBytes- DE: "read_concatenated_archives"-"\003\000"-
+#4596	NEW    cov: 1233 ft: 2199 corp: 161/390Kb lim: 10240 exec/s: 0 rss: 218Mb L: 53/10240 MS: 4 PersAutoDict-PersAutoDict-EraseBytes-CopyPart- DE: "0ust"-"00"-
+#4637	REDUCE cov: 1233 ft: 2201 corp: 162/390Kb lim: 10240 exec/s: 0 rss: 219Mb L: 28/10240 MS: 1 EraseBytes-
+#4739	NEW    cov: 1236 ft: 2204 corp: 163/390Kb lim: 10240 exec/s: 0 rss: 223Mb L: 87/10240 MS: 2 ChangeByte-CMP- DE: "begin "-
+#4764	REDUCE cov: 1236 ft: 2204 corp: 163/390Kb lim: 10240 exec/s: 0 rss: 225Mb L: 1421/10240 MS: 5 ChangeASCIIInt-InsertByte-EraseBytes-ChangeByte-InsertRepeatedBytes-
+#4778	REDUCE cov: 1236 ft: 2204 corp: 163/386Kb lim: 10240 exec/s: 0 rss: 225Mb L: 6208/10240 MS: 4 ChangeBit-EraseBytes-ShuffleBytes-InsertByte-
+#4791	REDUCE cov: 1236 ft: 2204 corp: 163/384Kb lim: 10240 exec/s: 0 rss: 226Mb L: 7033/10240 MS: 3 ChangeBinInt-EraseBytes-CrossOver-
+#4849	NEW    cov: 1237 ft: 2205 corp: 164/384Kb lim: 10240 exec/s: 0 rss: 228Mb L: 174/10240 MS: 3 PersAutoDict-ChangeBit-CMP- DE: "\003\000"-"\355\253\356\333"-
+#4957	REDUCE cov: 1237 ft: 2205 corp: 164/382Kb lim: 10240 exec/s: 0 rss: 232Mb L: 4080/10240 MS: 3 PersAutoDict-ManualDict-EraseBytes- DE: "\001!L\030"-"ustar\000"-
+#5038	REDUCE cov: 1237 ft: 2205 corp: 164/382Kb lim: 10240 exec/s: 0 rss: 235Mb L: 378/10240 MS: 1 EraseBytes-
+#5039	REDUCE cov: 1241 ft: 2217 corp: 165/386Kb lim: 10240 exec/s: 0 rss: 235Mb L: 4414/10240 MS: 1 InsertRepeatedBytes-
+#5062	REDUCE cov: 1241 ft: 2217 corp: 165/386Kb lim: 10240 exec/s: 0 rss: 236Mb L: 31/10240 MS: 3 ChangeASCIIInt-EraseBytes-InsertByte-
+#5067	NEW    cov: 1241 ft: 2218 corp: 166/396Kb lim: 10240 exec/s: 0 rss: 236Mb L: 10205/10240 MS: 5 ShuffleBytes-ChangeBinInt-InsertRepeatedBytes-CopyPart-InsertRepeatedBytes-
+#5198	REDUCE cov: 1241 ft: 2218 corp: 166/391Kb lim: 10240 exec/s: 0 rss: 243Mb L: 3351/10240 MS: 1 CrossOver-
+#5209	REDUCE cov: 1241 ft: 2218 corp: 166/391Kb lim: 10240 exec/s: 0 rss: 243Mb L: 698/10240 MS: 1 EraseBytes-
+#5243	REDUCE cov: 1241 ft: 2218 corp: 166/390Kb lim: 10240 exec/s: 0 rss: 244Mb L: 835/10240 MS: 4 InsertRepeatedBytes-ManualDict-ChangeByte-EraseBytes- DE: "path="-
+#5368	NEW    cov: 1242 ft: 2219 corp: 167/390Kb lim: 10240 exec/s: 0 rss: 248Mb L: 73/10240 MS: 5 ShuffleBytes-ShuffleBytes-ManualDict-PersAutoDict-InsertByte- DE: "linkpath="-"L"-
+#5384	REDUCE cov: 1242 ft: 2219 corp: 167/389Kb lim: 10240 exec/s: 0 rss: 249Mb L: 1589/10240 MS: 1 EraseBytes-
+#5487	NEW    cov: 1242 ft: 2220 corp: 168/389Kb lim: 10240 exec/s: 0 rss: 252Mb L: 162/10240 MS: 3 CMP-ChangeBit-InsertByte- DE: "\037\213\010"-
+#5496	NEW    cov: 1243 ft: 2240 corp: 169/390Kb lim: 10240 exec/s: 0 rss: 252Mb L: 124/10240 MS: 4 ManualDict-ChangeBinInt-PersAutoDict-InsertRepeatedBytes- DE: "uname="-"RHT.security.selinux="-
+#5521	REDUCE cov: 1243 ft: 2240 corp: 169/389Kb lim: 10240 exec/s: 0 rss: 252Mb L: 126/10240 MS: 5 ShuffleBytes-ChangeASCIIInt-ShuffleBytes-ChangeASCIIInt-EraseBytes-
+#5536	NEW    cov: 1244 ft: 2241 corp: 170/390Kb lim: 10240 exec/s: 0 rss: 253Mb L: 106/10240 MS: 5 ChangeBit-InsertByte-CMP-CMP-InsertByte- DE: "A\000\000\000\000\000\000\000"-"\000\000\000\000\000\000\000@"-
+#5594	REDUCE cov: 1244 ft: 2241 corp: 170/390Kb lim: 10240 exec/s: 0 rss: 256Mb L: 1308/10240 MS: 3 EraseBytes-ManualDict-InsertRepeatedBytes- DE: "ustar  \000"-
+#5660	NEW    cov: 1246 ft: 2243 corp: 171/390Kb lim: 10240 exec/s: 0 rss: 257Mb L: 18/10240 MS: 1 PersAutoDict- DE: "\037\213\010"-
+#5668	REDUCE cov: 1246 ft: 2243 corp: 171/390Kb lim: 10240 exec/s: 0 rss: 258Mb L: 163/10240 MS: 3 ShuffleBytes-EraseBytes-ManualDict- DE: "SUN.holesdata="-
+	NEW_FUNC[1/13]: 0x5d99ef8537b0 in archive_entry_copy_pathname _agent_work/build/./libarchive/libarchive/archive_entry.c:1278
+	NEW_FUNC[2/13]: 0x5d99ef8aed30 in read_header _agent_work/build/./libarchive/libarchive/archive_read_support_format_mtree.c:1077
+#5807	NEW    cov: 1334 ft: 2412 corp: 172/390Kb lim: 10240 exec/s: 0 rss: 263Mb L: 38/10240 MS: 4 ChangeByte-ManualDict-ManualDict-CrossOver- DE: "Mac OS X xattr"-"gid="-
+#5880	REDUCE cov: 1334 ft: 2412 corp: 172/390Kb lim: 10240 exec/s: 0 rss: 265Mb L: 135/10240 MS: 3 PersAutoDict-EraseBytes-PersAutoDict- DE: "\376/\265("-"LZIP"-
+#5929	REDUCE cov: 1334 ft: 2412 corp: 172/390Kb lim: 10240 exec/s: 0 rss: 267Mb L: 1264/10240 MS: 4 ChangeByte-InsertByte-PersAutoDict-EraseBytes- DE: "\211LZO\000\015\012\032\012"-
+#5985	REDUCE cov: 1334 ft: 2412 corp: 172/389Kb lim: 10240 exec/s: 0 rss: 270Mb L: 879/10240 MS: 1 EraseBytes-
+#5988	REDUCE cov: 1334 ft: 2412 corp: 172/388Kb lim: 10240 exec/s: 0 rss: 270Mb L: 7839/10240 MS: 3 ShuffleBytes-CMP-EraseBytes- DE: "\001\000\000\000\000\000\000\021"-
+#6029	REDUCE cov: 1334 ft: 2412 corp: 172/388Kb lim: 10240 exec/s: 0 rss: 272Mb L: 193/10240 MS: 1 EraseBytes-
+#6050	NEW    cov: 1334 ft: 2413 corp: 173/388Kb lim: 10240 exec/s: 0 rss: 273Mb L: 40/10240 MS: 1 CrossOver-
+#6158	REDUCE cov: 1334 ft: 2413 corp: 173/388Kb lim: 10240 exec/s: 0 rss: 276Mb L: 145/10240 MS: 3 ChangeBinInt-EraseBytes-InsertRepeatedBytes-
+#6181	REDUCE cov: 1334 ft: 2413 corp: 173/388Kb lim: 10240 exec/s: 0 rss: 276Mb L: 78/10240 MS: 3 ManualDict-ChangeBit-EraseBytes- DE: "LIBARCHIVE.creationtime="-
+#6197	NEW    cov: 1334 ft: 2443 corp: 174/388Kb lim: 10240 exec/s: 0 rss: 277Mb L: 38/10240 MS: 1 ManualDict- DE: "SCHILY.xattr."-
+#6213	REDUCE cov: 1334 ft: 2443 corp: 174/388Kb lim: 10240 exec/s: 0 rss: 278Mb L: 71/10240 MS: 1 EraseBytes-
+#6214	REDUCE cov: 1334 ft: 2443 corp: 174/388Kb lim: 10240 exec/s: 0 rss: 278Mb L: 114/10240 MS: 1 EraseBytes-
+#6244	NEW    cov: 1334 ft: 2445 corp: 175/391Kb lim: 10240 exec/s: 0 rss: 280Mb L: 2331/10240 MS: 5 EraseBytes-InsertRepeatedBytes-InsertRepeatedBytes-ShuffleBytes-PersAutoDict- DE: "?\000\000\000\000\000\000\000"-
+	NEW_FUNC[1/1]: 0x5d99ef90f0f0 in read_eocd _agent_work/build/./libarchive/libarchive/archive_read_support_format_zip.c:4063
+#6434	NEW    cov: 1337 ft: 2449 corp: 176/391Kb lim: 10240 exec/s: 0 rss: 284Mb L: 184/10240 MS: 5 EraseBytes-CMP-ChangeBinInt-ChangeByte-InsertRepeatedBytes- DE: "PK\005\006"-
+#6482	NEW    cov: 1338 ft: 2450 corp: 177/391Kb lim: 10240 exec/s: 0 rss: 284Mb L: 159/10240 MS: 3 ChangeASCIIInt-ManualDict-InsertRepeatedBytes- DE: "ctime="-
+#6486	REDUCE cov: 1339 ft: 2451 corp: 178/394Kb lim: 10240 exec/s: 0 rss: 284Mb L: 2722/10240 MS: 4 ChangeBit-CrossOver-ManualDict-PersAutoDict- DE: "ctime="-"BZh"-
+#6583	REDUCE cov: 1339 ft: 2451 corp: 178/390Kb lim: 10240 exec/s: 0 rss: 284Mb L: 6430/10240 MS: 2 InsertByte-EraseBytes-
+#6814	NEW    cov: 1341 ft: 2454 corp: 179/390Kb lim: 10240 exec/s: 0 rss: 284Mb L: 12/10240 MS: 1 EraseBytes-
+#6854	REDUCE cov: 1341 ft: 2454 corp: 179/390Kb lim: 10240 exec/s: 0 rss: 285Mb L: 3150/10240 MS: 5 CMP-ManualDict-EraseBytes-InsertRepeatedBytes-InsertByte- DE: "\000\000\000\000\000\000\000\033"-"compat-2x"-
+#6866	REDUCE cov: 1341 ft: 2455 corp: 180/395Kb lim: 10240 exec/s: 0 rss: 285Mb L: 5363/10240 MS: 2 ChangeBit-InsertRepeatedBytes-
+#6892	NEW    cov: 1341 ft: 2456 corp: 181/404Kb lim: 10240 exec/s: 0 rss: 286Mb L: 8487/10240 MS: 1 EraseBytes-
+#6917	NEW    cov: 1341 ft: 2457 corp: 182/404Kb lim: 10240 exec/s: 0 rss: 286Mb L: 168/10240 MS: 5 CopyPart-ChangeBit-ChangeASCIIInt-ChangeBinInt-EraseBytes-
+	NEW_FUNC[1/2]: 0x5d99ef9654c0 in archive_le32dec _agent_work/build/./libarchive/libarchive/archive_endian.h:144
+	NEW_FUNC[2/2]: 0x5d99ef965590 in archive_le16dec _agent_work/build/./libarchive/libarchive/archive_endian.h:115
+#7027	NEW    cov: 1362 ft: 2492 corp: 183/412Kb lim: 10240 exec/s: 0 rss: 287Mb L: 8732/10240 MS: 5 EraseBytes-InsertRepeatedBytes-PersAutoDict-ShuffleBytes-InsertByte- DE: "\177ELF"-
+#7072	NEW    cov: 1362 ft: 2493 corp: 184/415Kb lim: 10240 exec/s: 0 rss: 287Mb L: 3109/10240 MS: 5 CrossOver-CopyPart-EraseBytes-PersAutoDict-CrossOver- DE: "\000\000\000\000"-
+#7129	NEW    cov: 1371 ft: 2577 corp: 185/415Kb lim: 10240 exec/s: 0 rss: 287Mb L: 38/10240 MS: 2 ChangeASCIIInt-ManualDict- DE: "charset="-
+#7143	REDUCE cov: 1371 ft: 2577 corp: 185/415Kb lim: 10240 exec/s: 0 rss: 287Mb L: 1211/10240 MS: 4 ChangeByte-CopyPart-ShuffleBytes-EraseBytes-
+#7220	REDUCE cov: 1371 ft: 2577 corp: 185/411Kb lim: 10240 exec/s: 0 rss: 287Mb L: 2197/10240 MS: 2 EraseBytes-EraseBytes-
+#7249	REDUCE cov: 1371 ft: 2577 corp: 185/411Kb lim: 10240 exec/s: 0 rss: 287Mb L: 3397/10240 MS: 4 InsertByte-ManualDict-CopyPart-EraseBytes- DE: "GNU.sparse.offset="-
+#7295	REDUCE cov: 1371 ft: 2577 corp: 185/410Kb lim: 10240 exec/s: 0 rss: 287Mb L: 1681/10240 MS: 1 EraseBytes-
+#7358	REDUCE cov: 1371 ft: 2577 corp: 185/410Kb lim: 10240 exec/s: 0 rss: 287Mb L: 2119/10240 MS: 3 InsertRepeatedBytes-CopyPart-EraseBytes-
+#7494	REDUCE cov: 1371 ft: 2577 corp: 185/410Kb lim: 10240 exec/s: 0 rss: 289Mb L: 198/10240 MS: 1 EraseBytes-
+#7519	NEW    cov: 1372 ft: 2579 corp: 186/410Kb lim: 10240 exec/s: 0 rss: 290Mb L: 23/10240 MS: 5 EraseBytes-ChangeASCIIInt-ChangeBit-ChangeBit-InsertByte-
+#7521	REDUCE cov: 1372 ft: 2579 corp: 186/410Kb lim: 10240 exec/s: 0 rss: 290Mb L: 91/10240 MS: 2 EraseBytes-EraseBytes-
+#7522	REDUCE cov: 1372 ft: 2579 corp: 186/409Kb lim: 10240 exec/s: 0 rss: 290Mb L: 3211/10240 MS: 1 EraseBytes-
+#7593	NEW    cov: 1374 ft: 2582 corp: 187/409Kb lim: 10240 exec/s: 0 rss: 290Mb L: 17/10240 MS: 1 EraseBytes-
+#7677	REDUCE cov: 1374 ft: 2582 corp: 187/409Kb lim: 10240 exec/s: 0 rss: 290Mb L: 56/10240 MS: 4 InsertByte-ShuffleBytes-ChangeASCIIInt-EraseBytes-
+#7742	REDUCE cov: 1374 ft: 2582 corp: 187/409Kb lim: 10240 exec/s: 0 rss: 290Mb L: 6112/10240 MS: 5 EraseBytes-ChangeBinInt-InsertRepeatedBytes-ChangeBinInt-CMP- DE: "\355\253\356\333"-
+#7746	REDUCE cov: 1374 ft: 2582 corp: 187/409Kb lim: 10240 exec/s: 0 rss: 290Mb L: 315/10240 MS: 4 ChangeBinInt-PersAutoDict-ChangeASCIIInt-EraseBytes- DE: "ctime="-
+#7783	REDUCE cov: 1374 ft: 2582 corp: 187/409Kb lim: 10240 exec/s: 0 rss: 290Mb L: 42/10240 MS: 2 ChangeBinInt-EraseBytes-
+#7789	REDUCE cov: 1374 ft: 2582 corp: 187/409Kb lim: 10240 exec/s: 0 rss: 290Mb L: 17/10240 MS: 1 EraseBytes-
+#7795	NEW    cov: 1374 ft: 2585 corp: 188/409Kb lim: 10240 exec/s: 0 rss: 290Mb L: 9/10240 MS: 1 EraseBytes-
+#7843	REDUCE cov: 1374 ft: 2585 corp: 188/409Kb lim: 10240 exec/s: 0 rss: 290Mb L: 276/10240 MS: 3 ChangeBinInt-InsertByte-EraseBytes-
+#7858	REDUCE cov: 1374 ft: 2585 corp: 188/407Kb lim: 10240 exec/s: 0 rss: 290Mb L: 1309/10240 MS: 5 CrossOver-ChangeBinInt-ChangeBit-ShuffleBytes-InsertByte-
+#7874	NEW    cov: 1374 ft: 2592 corp: 189/408Kb lim: 10240 exec/s: 0 rss: 290Mb L: 164/10240 MS: 1 InsertRepeatedBytes-
+#7913	NEW    cov: 1375 ft: 2593 corp: 190/413Kb lim: 10240 exec/s: 0 rss: 290Mb L: 5677/10240 MS: 4 InsertRepeatedBytes-EraseBytes-CMP-CrossOver- DE: "LRZI"-
+#8016	REDUCE cov: 1375 ft: 2593 corp: 190/412Kb lim: 10240 exec/s: 0 rss: 290Mb L: 3673/10240 MS: 3 ChangeBinInt-EraseBytes-CrossOver-
+#8083	REDUCE cov: 1375 ft: 2593 corp: 190/412Kb lim: 10240 exec/s: 0 rss: 290Mb L: 94/10240 MS: 2 EraseBytes-InsertByte-
+#8097	REDUCE cov: 1375 ft: 2593 corp: 190/412Kb lim: 10240 exec/s: 0 rss: 290Mb L: 97/10240 MS: 4 InsertRepeatedBytes-ChangeBit-ChangeByte-EraseBytes-
+#8098	NEW    cov: 1375 ft: 2611 corp: 191/412Kb lim: 10240 exec/s: 0 rss: 290Mb L: 38/10240 MS: 1 CopyPart-
+#8169	NEW    cov: 1376 ft: 2612 corp: 192/412Kb lim: 10240 exec/s: 0 rss: 291Mb L: 14/10240 MS: 1 EraseBytes-
+#8190	REDUCE cov: 1376 ft: 2613 corp: 193/413Kb lim: 10240 exec/s: 0 rss: 291Mb L: 846/10240 MS: 1 PersAutoDict- DE: "GNU.sparse.realsize="-
+#8230	REDUCE cov: 1376 ft: 2613 corp: 193/411Kb lim: 10240 exec/s: 0 rss: 291Mb L: 6551/10240 MS: 5 ManualDict-ChangeASCIIInt-CopyPart-PersAutoDict-EraseBytes- DE: "SCHILY.acl.default="-"\355\253\356\333"-
+#8261	REDUCE cov: 1376 ft: 2613 corp: 193/408Kb lim: 10240 exec/s: 0 rss: 291Mb L: 5307/10240 MS: 1 EraseBytes-
+
+gzip: stdin: invalid compressed data--format violated
+	NEW_FUNC[1/10]: 0x5d99ef863660 in gzip_bidder_init _agent_work/build/./libarchive/libarchive/archive_read_support_filter_gzip.c:260
+	NEW_FUNC[2/10]: 0x5d99ef864ba0 in __archive_read_program _agent_work/build/./libarchive/libarchive/archive_read_support_filter_program.c:401
+#8275	NEW    cov: 1454 ft: 2717 corp: 194/412Kb lim: 10240 exec/s: 0 rss: 292Mb L: 3694/10240 MS: 4 PersAutoDict-CrossOver-InsertRepeatedBytes-PersAutoDict- DE: "read_concatenated_archives"-"\037\213\010"-
+#8326	NEW    cov: 1454 ft: 2718 corp: 195/412Kb lim: 10240 exec/s: 0 rss: 292Mb L: 38/10240 MS: 1 ChangeByte-
+#8328	NEW    cov: 1454 ft: 2735 corp: 196/412Kb lim: 10240 exec/s: 0 rss: 292Mb L: 186/10240 MS: 2 ChangeBinInt-CopyPart-
+#8340	NEW    cov: 1467 ft: 2764 corp: 197/412Kb lim: 10240 exec/s: 0 rss: 292Mb L: 42/10240 MS: 2 EraseBytes-CMP- DE: "#mtree"-
+#8359	REDUCE cov: 1467 ft: 2764 corp: 197/412Kb lim: 10240 exec/s: 0 rss: 292Mb L: 88/10240 MS: 4 ChangeByte-ChangeBit-EraseBytes-InsertByte-
+#8370	NEW    cov: 1467 ft: 2769 corp: 198/412Kb lim: 10240 exec/s: 0 rss: 292Mb L: 38/10240 MS: 1 ChangeByte-
+#8390	NEW    cov: 1467 ft: 2813 corp: 199/412Kb lim: 10240 exec/s: 0 rss: 292Mb L: 32/10240 MS: 5 ManualDict-ShuffleBytes-EraseBytes-PersAutoDict-ChangeByte- DE: "gname="-"mac-ext"-
+#8453	REDUCE cov: 1467 ft: 2813 corp: 199/412Kb lim: 10240 exec/s: 0 rss: 292Mb L: 236/10240 MS: 3 EraseBytes-ShuffleBytes-InsertByte-
+#8456	NEW    cov: 1467 ft: 2814 corp: 200/414Kb lim: 10240 exec/s: 0 rss: 292Mb L: 2511/10240 MS: 3 ChangeBinInt-CrossOver-ManualDict- DE: "00"-
+#8582	REDUCE cov: 1467 ft: 2814 corp: 200/414Kb lim: 10240 exec/s: 0 rss: 292Mb L: 2816/10240 MS: 1 EraseBytes-
+#8698	NEW    cov: 1467 ft: 2819 corp: 201/414Kb lim: 10240 exec/s: 0 rss: 292Mb L: 10/10240 MS: 1 EraseBytes-
+#8830	REDUCE cov: 1467 ft: 2819 corp: 201/413Kb lim: 10240 exec/s: 0 rss: 292Mb L: 688/10240 MS: 2 EraseBytes-ManualDict- DE: "compat-2x"-
+	NEW_FUNC[1/3]: 0x5d99ef8aead0 in mtree_cmp_key _agent_work/build/./libarchive/libarchive/archive_read_support_format_mtree.c:206
+	NEW_FUNC[2/3]: 0x5d99ef95d1c0 in __archive_rb_tree_find_node _agent_work/build/./libarchive/libarchive/archive_rb.c:104
+#8921	NEW    cov: 1479 ft: 2831 corp: 202/413Kb lim: 10240 exec/s: 0 rss: 292Mb L: 38/10240 MS: 1 ChangeBinInt-
+#9071	REDUCE cov: 1479 ft: 2831 corp: 202/413Kb lim: 10240 exec/s: 0 rss: 292Mb L: 2587/10240 MS: 5 EraseBytes-InsertByte-ShuffleBytes-ShuffleBytes-InsertByte-
+#9133	NEW    cov: 1479 ft: 2833 corp: 203/413Kb lim: 10240 exec/s: 0 rss: 292Mb L: 100/10240 MS: 2 CopyPart-CrossOver-
+#9229	NEW    cov: 1479 ft: 2834 corp: 204/413Kb lim: 10240 exec/s: 0 rss: 292Mb L: 18/10240 MS: 1 EraseBytes-
+#9315	REDUCE cov: 1479 ft: 2834 corp: 204/413Kb lim: 10240 exec/s: 0 rss: 293Mb L: 157/10240 MS: 1 EraseBytes-
+#9371	NEW    cov: 1479 ft: 2836 corp: 205/413Kb lim: 10240 exec/s: 0 rss: 293Mb L: 124/10240 MS: 1 ChangeBinInt-
+#9372	REDUCE cov: 1479 ft: 2836 corp: 205/413Kb lim: 10240 exec/s: 0 rss: 293Mb L: 62/10240 MS: 1 EraseBytes-
+#9388	NEW    cov: 1479 ft: 2842 corp: 206/413Kb lim: 10240 exec/s: 0 rss: 294Mb L: 31/10240 MS: 1 CopyPart-
+#9391	NEW    cov: 1479 ft: 2852 corp: 207/413Kb lim: 10240 exec/s: 0 rss: 294Mb L: 37/10240 MS: 3 ManualDict-InsertByte-EraseBytes- DE: "GNU.sparse.name="-
+
+gzip: stdin: invalid compressed data--format violated
+#9564	NEW    cov: 1479 ft: 2853 corp: 208/417Kb lim: 10240 exec/s: 0 rss: 295Mb L: 3703/10240 MS: 3 InsertByte-ShuffleBytes-CMP- DE: "l\000\000\000\000\000\000\000"-
+#9588	REDUCE cov: 1479 ft: 2861 corp: 209/417Kb lim: 10240 exec/s: 0 rss: 295Mb L: 151/10240 MS: 4 ManualDict-InsertRepeatedBytes-PersAutoDict-ManualDict- DE: "GNU.sparse.numbytes="-"L"-"read_concatenated_archives"-
+#9646	NEW    cov: 1479 ft: 2862 corp: 210/417Kb lim: 10240 exec/s: 0 rss: 295Mb L: 165/10240 MS: 3 ChangeByte-EraseBytes-InsertRepeatedBytes-
+#9692	NEW    cov: 1479 ft: 2863 corp: 211/417Kb lim: 10240 exec/s: 0 rss: 295Mb L: 32/10240 MS: 1 ChangeBit-
+#9721	REDUCE cov: 1479 ft: 2863 corp: 211/417Kb lim: 10240 exec/s: 0 rss: 295Mb L: 746/10240 MS: 4 ChangeASCIIInt-CMP-InsertRepeatedBytes-EraseBytes- DE: "\000\000\000\000"-
+#9726	NEW    cov: 1479 ft: 2868 corp: 212/417Kb lim: 10240 exec/s: 0 rss: 295Mb L: 62/10240 MS: 5 PersAutoDict-ChangeBit-ChangeBit-ChangeBinInt-ManualDict- DE: "atime="-"LIBARCHIVE.digest="-
+#9738	NEW    cov: 1479 ft: 2869 corp: 213/418Kb lim: 10240 exec/s: 0 rss: 295Mb L: 1367/10240 MS: 2 EraseBytes-EraseBytes-
+#9740	REDUCE cov: 1479 ft: 2869 corp: 213/417Kb lim: 10240 exec/s: 0 rss: 295Mb L: 1405/10240 MS: 2 ChangeBit-EraseBytes-
+#9749	REDUCE cov: 1479 ft: 2869 corp: 213/417Kb lim: 10240 exec/s: 0 rss: 295Mb L: 223/10240 MS: 4 EraseBytes-PersAutoDict-CMP-ManualDict- DE: "\000\000\000\000\000\000\000@"-"ANSI_"-"charset="-
+#9760	NEW    cov: 1479 ft: 2872 corp: 214/417Kb lim: 10240 exec/s: 0 rss: 295Mb L: 38/10240 MS: 1 ChangeByte-
+#9783	NEW    cov: 1479 ft: 2873 corp: 215/418Kb lim: 10240 exec/s: 0 rss: 295Mb L: 345/10240 MS: 3 PersAutoDict-ManualDict-ChangeByte- DE: "\377\007"-"LIBARCHIVE.creationtime="-
+
+gzip: stdin: invalid compressed data--format violated
+
+gzip: stdin: invalid compressed data--format violated
+#9860	NEW    cov: 1482 ft: 2881 corp: 216/418Kb lim: 10240 exec/s: 0 rss: 295Mb L: 188/10240 MS: 2 ChangeBinInt-InsertRepeatedBytes-
+#9896	REDUCE cov: 1482 ft: 2881 corp: 216/418Kb lim: 10240 exec/s: 0 rss: 295Mb L: 1695/10240 MS: 1 EraseBytes-
+#9915	REDUCE cov: 1482 ft: 2881 corp: 216/418Kb lim: 10240 exec/s: 0 rss: 295Mb L: 127/10240 MS: 4 InsertByte-PersAutoDict-CrossOver-EraseBytes- DE: "l\000\000\000\000\000\000\000"-
+#10142	REDUCE cov: 1482 ft: 2881 corp: 216/418Kb lim: 10240 exec/s: 0 rss: 295Mb L: 116/10240 MS: 2 EraseBytes-InsertByte-
+#10158	REDUCE cov: 1482 ft: 2881 corp: 216/417Kb lim: 10240 exec/s: 0 rss: 295Mb L: 1947/10240 MS: 1 CrossOver-
+#10205	REDUCE cov: 1482 ft: 2881 corp: 216/417Kb lim: 10240 exec/s: 0 rss: 295Mb L: 4794/10240 MS: 2 EraseBytes-InsertRepeatedBytes-
+#10222	REDUCE cov: 1482 ft: 2881 corp: 216/416Kb lim: 10240 exec/s: 0 rss: 295Mb L: 1383/10240 MS: 2 CMP-EraseBytes- DE: "zip"-
+#10273	REDUCE cov: 1482 ft: 2881 corp: 216/416Kb lim: 10240 exec/s: 0 rss: 295Mb L: 1203/10240 MS: 1 EraseBytes-
+#10320	NEW    cov: 1482 ft: 2882 corp: 217/416Kb lim: 10240 exec/s: 0 rss: 295Mb L: 9/10240 MS: 2 ChangeByte-PersAutoDict- DE: "\000\000\000\000\000\000\000@"-
+#10525	REDUCE cov: 1482 ft: 2882 corp: 217/414Kb lim: 10240 exec/s: 0 rss: 295Mb L: 2920/10240 MS: 5 InsertRepeatedBytes-EraseBytes-ChangeBit-EraseBytes-PersAutoDict- DE: "070701"-
+#10572	REDUCE cov: 1482 ft: 2882 corp: 217/414Kb lim: 10240 exec/s: 0 rss: 295Mb L: 1560/10240 MS: 2 ChangeByte-EraseBytes-
+#10659	REDUCE cov: 1482 ft: 2882 corp: 217/413Kb lim: 10240 exec/s: 0 rss: 295Mb L: 2197/10240 MS: 2 EraseBytes-EraseBytes-
+#10700	REDUCE cov: 1482 ft: 2882 corp: 217/413Kb lim: 10240 exec/s: 0 rss: 295Mb L: 192/10240 MS: 1 EraseBytes-
+#10786	REDUCE cov: 1482 ft: 2888 corp: 218/418Kb lim: 10240 exec/s: 0 rss: 295Mb L: 5341/10240 MS: 1 CrossOver-
+#10907	REDUCE cov: 1484 ft: 2896 corp: 219/422Kb lim: 10240 exec/s: 0 rss: 295Mb L: 4086/10240 MS: 1 PersAutoDict- DE: "#mtree"-
+
+gzip: stdin: invalid compressed data--format violated
+
+gzip: stdin: invalid compressed data--format violated
+
+gzip: stdin: invalid compressed data--format violated
+#10997	REDUCE cov: 1484 ft: 2897 corp: 220/423Kb lim: 10240 exec/s: 0 rss: 295Mb L: 1334/10240 MS: 5 ChangeBinInt-InsertRepeatedBytes-CopyPart-InsertRepeatedBytes-ManualDict- DE: "ustar  \000"-
+
+gzip: stdin: invalid compressed data--format violated
+
+gzip: stdin: invalid compressed data--format violated
+#11026	REDUCE cov: 1485 ft: 2901 corp: 221/423Kb lim: 10240 exec/s: 0 rss: 295Mb L: 36/10240 MS: 4 PersAutoDict-PersAutoDict-CrossOver-CopyPart- DE: "RHT.security.selinux="-"A\000\000\000\000\000\000\000"-
+#11054	NEW    cov: 1486 ft: 2902 corp: 222/424Kb lim: 10240 exec/s: 0 rss: 295Mb L: 137/10240 MS: 3 ManualDict-ChangeBit-PersAutoDict- DE: "path="-"l\000\000\000\000\000\000\000"-
+#11120	REDUCE cov: 1486 ft: 2902 corp: 222/424Kb lim: 10240 exec/s: 0 rss: 296Mb L: 3301/10240 MS: 1 EraseBytes-
+#11131	REDUCE cov: 1486 ft: 2902 corp: 222/424Kb lim: 10240 exec/s: 0 rss: 296Mb L: 37/10240 MS: 1 EraseBytes-
+#11203	NEW    cov: 1486 ft: 2919 corp: 223/424Kb lim: 10240 exec/s: 0 rss: 296Mb L: 34/10240 MS: 2 CMP-ManualDict- DE: "\001\000\000\000\000\000\000\000"-"GNU.sparse.name="-
+#11210	NEW    cov: 1487 ft: 2921 corp: 224/424Kb lim: 10240 exec/s: 0 rss: 296Mb L: 10/10240 MS: 2 CopyPart-InsertByte-
+#11343	REDUCE cov: 1487 ft: 2921 corp: 224/424Kb lim: 10240 exec/s: 11343 rss: 296Mb L: 81/10240 MS: 3 ManualDict-CrossOver-EraseBytes- DE: "ctime="-
+
+gzip: stdin: invalid compressed data--format violated
+
+gzip: stdin: invalid compressed data--format violated
+
+gzip: stdin: invalid compressed data--format violated
+#11352	REDUCE cov: 1487 ft: 2921 corp: 224/422Kb lim: 10240 exec/s: 11352 rss: 296Mb L: 2158/10240 MS: 4 InsertByte-EraseBytes-ChangeBinInt-InsertByte-
+#11417	NEW    cov: 1487 ft: 2922 corp: 225/422Kb lim: 10240 exec/s: 11417 rss: 297Mb L: 196/10240 MS: 3 CMP-CopyPart-CopyPart- DE: "\000\000"-
+#11459	NEW    cov: 1488 ft: 2931 corp: 226/422Kb lim: 10240 exec/s: 11459 rss: 297Mb L: 209/10240 MS: 2 InsertRepeatedBytes-EraseBytes-
+
+gzip: stdin: invalid compressed data--format violated
+#11490	NEW    cov: 1488 ft: 2938 corp: 227/423Kb lim: 10240 exec/s: 11490 rss: 297Mb L: 164/10240 MS: 1 ManualDict- DE: "SCHILY.acl.access="-
+#11598	NEW    cov: 1488 ft: 2939 corp: 228/423Kb lim: 10240 exec/s: 11598 rss: 297Mb L: 47/10240 MS: 3 InsertRepeatedBytes-ShuffleBytes-ShuffleBytes-
+#11615	NEW    cov: 1488 ft: 2941 corp: 229/423Kb lim: 10240 exec/s: 11615 rss: 297Mb L: 38/10240 MS: 2 ShuffleBytes-ChangeByte-
+#11637	NEW    cov: 1488 ft: 2942 corp: 230/433Kb lim: 10240 exec/s: 11637 rss: 297Mb L: 10212/10240 MS: 2 CopyPart-ChangeBit-
+#11650	REDUCE cov: 1488 ft: 2942 corp: 230/432Kb lim: 10240 exec/s: 11650 rss: 297Mb L: 9641/10240 MS: 3 ShuffleBytes-ChangeBinInt-EraseBytes-
+#11682	REDUCE cov: 1488 ft: 2942 corp: 230/432Kb lim: 10240 exec/s: 11682 rss: 297Mb L: 578/10240 MS: 2 ChangeBinInt-EraseBytes-
+#11704	NEW    cov: 1489 ft: 2945 corp: 231/432Kb lim: 10240 exec/s: 11704 rss: 297Mb L: 161/10240 MS: 2 ChangeByte-CMP- DE: "begin "-
+#11931	REDUCE cov: 1489 ft: 2945 corp: 231/432Kb lim: 10240 exec/s: 11931 rss: 297Mb L: 28/10240 MS: 2 ChangeByte-EraseBytes-
+#11972	NEW    cov: 1489 ft: 2950 corp: 232/432Kb lim: 10240 exec/s: 11972 rss: 297Mb L: 36/10240 MS: 1 CMP- DE: "\001\000\000\000\000\000\000\022"-
+#12010	REDUCE cov: 1489 ft: 2951 corp: 233/433Kb lim: 10240 exec/s: 12010 rss: 297Mb L: 746/10240 MS: 3 ChangeBit-ChangeBit-ChangeBit-
+#12021	REDUCE cov: 1489 ft: 2951 corp: 233/433Kb lim: 10240 exec/s: 12021 rss: 297Mb L: 3672/10240 MS: 1 EraseBytes-
+#12042	NEW    cov: 1490 ft: 2960 corp: 234/433Kb lim: 10240 exec/s: 12042 rss: 297Mb L: 197/10240 MS: 1 InsertByte-
+#12111	REDUCE cov: 1490 ft: 2960 corp: 234/433Kb lim: 10240 exec/s: 12111 rss: 297Mb L: 103/10240 MS: 4 ShuffleBytes-ManualDict-ManualDict-EraseBytes- DE: "mac-ext"-"LIBARCHIVE.digest="-
+#12291	REDUCE cov: 1490 ft: 2960 corp: 234/432Kb lim: 10240 exec/s: 12291 rss: 297Mb L: 1855/10240 MS: 5 CrossOver-ChangeASCIIInt-InsertRepeatedBytes-PersAutoDict-EraseBytes- DE: "\000\000\000\000"-
+#12387	REDUCE cov: 1490 ft: 2960 corp: 234/432Kb lim: 10240 exec/s: 12387 rss: 297Mb L: 29/10240 MS: 1 EraseBytes-
+#12391	NEW    cov: 1490 ft: 2966 corp: 235/432Kb lim: 10240 exec/s: 12391 rss: 297Mb L: 92/10240 MS: 4 EraseBytes-ChangeBinInt-PersAutoDict-EraseBytes- DE: "CP932"-
+#12395	REDUCE cov: 1490 ft: 2966 corp: 235/432Kb lim: 10240 exec/s: 12395 rss: 297Mb L: 1874/10240 MS: 4 PersAutoDict-CopyPart-EraseBytes-CMP- DE: "\000\000\000\000"-"\005\000"-
+#12407	REDUCE cov: 1490 ft: 2966 corp: 235/432Kb lim: 10240 exec/s: 12407 rss: 297Mb L: 64/10240 MS: 2 InsertByte-EraseBytes-
+#12419	REDUCE cov: 1490 ft: 2966 corp: 235/431Kb lim: 10240 exec/s: 12419 rss: 297Mb L: 971/10240 MS: 2 CrossOver-EraseBytes-
+#12566	NEW    cov: 1490 ft: 2967 corp: 236/431Kb lim: 10240 exec/s: 12566 rss: 297Mb L: 181/10240 MS: 2 ChangeBinInt-CopyPart-
+#12668	NEW    cov: 1491 ft: 2968 corp: 237/431Kb lim: 10240 exec/s: 12668 rss: 297Mb L: 39/10240 MS: 2 ShuffleBytes-PersAutoDict- DE: "BZh"-
+#12679	REDUCE cov: 1491 ft: 2968 corp: 237/431Kb lim: 10240 exec/s: 12679 rss: 297Mb L: 42/10240 MS: 1 EraseBytes-
+#12871	REDUCE cov: 1493 ft: 2970 corp: 238/432Kb lim: 10240 exec/s: 12871 rss: 297Mb L: 1016/10240 MS: 2 EraseBytes-CrossOver-
+#12949	REDUCE cov: 1493 ft: 2970 corp: 238/432Kb lim: 10240 exec/s: 12949 rss: 297Mb L: 2083/10240 MS: 3 EraseBytes-CMP-InsertByte- DE: "\200\000\000\000\000\000\000\000"-
+#13049	NEW    cov: 1497 ft: 2977 corp: 239/432Kb lim: 10240 exec/s: 13049 rss: 297Mb L: 40/10240 MS: 5 ShuffleBytes-ChangeBit-InsertByte-CopyPart-InsertByte-
+#13078	REDUCE cov: 1497 ft: 2977 corp: 239/432Kb lim: 10240 exec/s: 13078 rss: 297Mb L: 806/10240 MS: 4 CopyPart-ShuffleBytes-ChangeBit-EraseBytes-
+
+gzip: stdin: invalid compressed data--format violated
+
+gzip: stdin: invalid compressed data--format violated
+
+gzip: stdin: invalid compressed data--format violated
+
+gzip: stdin: invalid compressed data--format violated
+
+gzip: stdin: invalid compressed data--format violated
+#13276	REDUCE cov: 1497 ft: 2977 corp: 239/431Kb lim: 10240 exec/s: 13276 rss: 297Mb L: 806/10240 MS: 3 PersAutoDict-PersAutoDict-EraseBytes- DE: "\001\010"-"gid="-
+#13393	NEW    cov: 1497 ft: 2978 corp: 240/431Kb lim: 10240 exec/s: 13393 rss: 297Mb L: 53/10240 MS: 2 ManualDict-ManualDict- DE: "GNU.sparse.offset="-"comment="-
+#13571	REDUCE cov: 1497 ft: 2978 corp: 240/431Kb lim: 10240 exec/s: 13571 rss: 297Mb L: 19/10240 MS: 3 ChangeBinInt-CrossOver-CrossOver-
+#13636	REDUCE cov: 1497 ft: 2978 corp: 240/431Kb lim: 10240 exec/s: 13636 rss: 298Mb L: 92/10240 MS: 5 PersAutoDict-ChangeBit-CopyPart-ChangeByte-EraseBytes- DE: "\012\000\000\000"-
+#13702	REDUCE cov: 1497 ft: 2979 corp: 241/434Kb lim: 10240 exec/s: 13702 rss: 298Mb L: 2820/10240 MS: 1 CMP- DE: "LRZI"-
+#13714	REDUCE cov: 1497 ft: 2979 corp: 241/434Kb lim: 10240 exec/s: 13714 rss: 298Mb L: 25/10240 MS: 2 ChangeByte-EraseBytes-
+#13728	REDUCE cov: 1497 ft: 2979 corp: 241/434Kb lim: 10240 exec/s: 13728 rss: 298Mb L: 89/10240 MS: 4 CMP-InsertRepeatedBytes-PersAutoDict-EraseBytes- DE: "ANSI"-"ustar\000"-
+#13734	NEW    cov: 1498 ft: 2980 corp: 242/434Kb lim: 10240 exec/s: 13734 rss: 298Mb L: 70/10240 MS: 1 PersAutoDict- DE: "\001\000\000\000\000\000\000\022"-
+#13762	REDUCE cov: 1498 ft: 2980 corp: 242/434Kb lim: 10240 exec/s: 13762 rss: 298Mb L: 759/10240 MS: 3 CMP-ManualDict-EraseBytes- DE: "LZIP"-"ustar  \000"-
+#13975	REDUCE cov: 1498 ft: 2980 corp: 242/433Kb lim: 10240 exec/s: 13975 rss: 298Mb L: 8757/10240 MS: 3 ChangeByte-InsertByte-EraseBytes-
+#13981	NEW    cov: 1507 ft: 2995 corp: 243/433Kb lim: 10240 exec/s: 13981 rss: 298Mb L: 5/10240 MS: 1 EraseBytes-
+#14000	REDUCE cov: 1507 ft: 2996 corp: 244/439Kb lim: 10240 exec/s: 14000 rss: 298Mb L: 6552/10240 MS: 4 ChangeASCIIInt-ChangeBit-ChangeASCIIInt-InsertByte-
+#14077	REDUCE cov: 1507 ft: 2996 corp: 244/439Kb lim: 10240 exec/s: 14077 rss: 298Mb L: 617/10240 MS: 2 ChangeBinInt-EraseBytes-
+#14195	REDUCE cov: 1507 ft: 2996 corp: 244/439Kb lim: 10240 exec/s: 14195 rss: 298Mb L: 26/10240 MS: 3 CopyPart-PersAutoDict-EraseBytes- DE: "mac-ext"-
+#14281	REDUCE cov: 1507 ft: 2996 corp: 244/433Kb lim: 10240 exec/s: 14281 rss: 298Mb L: 3996/10240 MS: 1 CrossOver-
+#14295	NEW    cov: 1507 ft: 2999 corp: 245/434Kb lim: 10240 exec/s: 14295 rss: 298Mb L: 127/10240 MS: 4 ShuffleBytes-EraseBytes-CMP-InsertByte- DE: "\377\377\377\377\377\377\377\004"-
+#14299	NEW    cov: 1507 ft: 3000 corp: 246/443Kb lim: 10240 exec/s: 14299 rss: 298Mb L: 9219/10240 MS: 4 CrossOver-InsertRepeatedBytes-ShuffleBytes-CopyPart-
+#14357	REDUCE cov: 1507 ft: 3000 corp: 246/443Kb lim: 10240 exec/s: 14357 rss: 298Mb L: 249/10240 MS: 3 ChangeBinInt-CrossOver-EraseBytes-
+	NEW_FUNC[1/1]: 0x5d99ef864580 in lzop_bidder_init _agent_work/build/./libarchive/libarchive/archive_read_support_filter_lzop.c:155
+#14400	NEW    cov: 1510 ft: 3006 corp: 247/447Kb lim: 10240 exec/s: 14400 rss: 298Mb L: 4367/10240 MS: 3 InsertByte-ShuffleBytes-CMP- DE: "\211LZO\000\015\012\032\012"-
+#14444	REDUCE cov: 1510 ft: 3006 corp: 247/447Kb lim: 10240 exec/s: 14444 rss: 298Mb L: 1669/10240 MS: 4 ChangeBinInt-ManualDict-CMP-EraseBytes- DE: "g"-"ANSI_"-
+#14455	REDUCE cov: 1510 ft: 3006 corp: 247/447Kb lim: 10240 exec/s: 14455 rss: 298Mb L: 771/10240 MS: 1 EraseBytes-
+	NEW_FUNC[1/3]: 0x5d99ef8ba880 in archive_read_format_rar_read_header _agent_work/build/./libarchive/libarchive/archive_read_support_format_rar.c:910
+	NEW_FUNC[2/3]: 0x5d99ef8bddd0 in archive_read_support_format_rar_capabilities _agent_work/build/./libarchive/libarchive/archive_read_support_format_rar.c:770
+#14538	NEW    cov: 1527 ft: 3025 corp: 248/447Kb lim: 10240 exec/s: 14538 rss: 298Mb L: 127/10240 MS: 3 PersAutoDict-ShuffleBytes-CMP- DE: "L"-"Rar!\032\007\000"-
+#14580	NEW    cov: 1527 ft: 3026 corp: 249/447Kb lim: 10240 exec/s: 14580 rss: 298Mb L: 5/10240 MS: 2 ManualDict-ChangeBit- DE: "path="-
+
+gzip: stdin: invalid compressed data--format violated
+
+gzip: stdin: invalid compressed data--format violated
+
+gzip: stdin: invalid compressed data--format violated
+
+gzip: stdin: invalid compressed data--format violated
+#14628	REDUCE cov: 1527 ft: 3026 corp: 249/444Kb lim: 10240 exec/s: 14628 rss: 298Mb L: 3705/10240 MS: 3 InsertRepeatedBytes-ChangeBinInt-EraseBytes-
+#14711	REDUCE cov: 1527 ft: 3026 corp: 249/444Kb lim: 10240 exec/s: 14711 rss: 298Mb L: 1298/10240 MS: 3 CopyPart-PersAutoDict-EraseBytes- DE: "ustar  \000"-
+#14768	REDUCE cov: 1527 ft: 3026 corp: 249/441Kb lim: 10240 exec/s: 14768 rss: 298Mb L: 5263/10240 MS: 2 EraseBytes-CrossOver-
+#14787	REDUCE cov: 1527 ft: 3026 corp: 249/440Kb lim: 10240 exec/s: 14787 rss: 298Mb L: 5469/10240 MS: 4 PersAutoDict-CMP-ChangeASCIIInt-EraseBytes- DE: "\305\260\336\000"-"\001!L634568970"-
+#14829	REDUCE cov: 1527 ft: 3026 corp: 249/440Kb lim: 10240 exec/s: 14829 rss: 298Mb L: 1001/10240 MS: 2 ChangeBit-EraseBytes-
+#14904	NEW    cov: 1527 ft: 3028 corp: 250/440Kb lim: 10240 exec/s: 14904 rss: 298Mb L: 449/10240 MS: 5 CopyPart-CMP-CopyPart-ChangeBinInt-CopyPart- DE: "@\000\000\000\000\000\000\000"-
+#14911	REDUCE cov: 1527 ft: 3028 corp: 250/440Kb lim: 10240 exec/s: 14911 rss: 298Mb L: 678/10240 MS: 2 InsertRepeatedBytes-EraseBytes-
+#14913	REDUCE cov: 1527 ft: 3028 corp: 250/440Kb lim: 10240 exec/s: 14913 rss: 298Mb L: 25/10240 MS: 2 ChangeByte-EraseBytes-
+#14937	REDUCE cov: 1527 ft: 3028 corp: 250/440Kb lim: 10240 exec/s: 14937 rss: 298Mb L: 16/10240 MS: 4 ChangeBinInt-InsertByte-PersAutoDict-EraseBytes- DE: "ANSI"-
+#15075	NEW    cov: 1527 ft: 3036 corp: 251/440Kb lim: 10240 exec/s: 15075 rss: 298Mb L: 125/10240 MS: 3 ManualDict-PersAutoDict-InsertByte- DE: "GNU.sparse.major="-"0ust"-
+#15125	NEW    cov: 1527 ft: 3038 corp: 252/440Kb lim: 10240 exec/s: 15125 rss: 298Mb L: 102/10240 MS: 5 ChangeBinInt-ChangeBinInt-PersAutoDict-CrossOver-CMP- DE: "#mtree"-"\000\000\000\004"-
+
+gzip: stdin: invalid compressed data--format violated
+#15277	REDUCE cov: 1527 ft: 3038 corp: 252/440Kb lim: 10240 exec/s: 15277 rss: 298Mb L: 103/10240 MS: 2 EraseBytes-PersAutoDict- DE: "WARC/"-
+#15285	NEW    cov: 1527 ft: 3039 corp: 253/440Kb lim: 10240 exec/s: 15285 rss: 298Mb L: 62/10240 MS: 3 ShuffleBytes-ShuffleBytes-ChangeBit-
+#15335	REDUCE cov: 1527 ft: 3039 corp: 253/439Kb lim: 10240 exec/s: 15335 rss: 298Mb L: 3338/10240 MS: 5 PersAutoDict-InsertByte-EraseBytes-ChangeBit-InsertByte- DE: "uname="-
+#15336	REDUCE cov: 1527 ft: 3039 corp: 253/439Kb lim: 10240 exec/s: 15336 rss: 298Mb L: 55/10240 MS: 1 EraseBytes-
+#15338	NEW    cov: 1528 ft: 3040 corp: 254/439Kb lim: 10240 exec/s: 15338 rss: 298Mb L: 28/10240 MS: 2 CrossOver-CopyPart-
+
+gzip: stdin: invalid compressed data--format violated
+#15439	REDUCE cov: 1534 ft: 3046 corp: 255/439Kb lim: 10240 exec/s: 15439 rss: 298Mb L: 81/10240 MS: 1 PersAutoDict- DE: "\037\213\010"-
+#15497	REDUCE cov: 1534 ft: 3046 corp: 255/439Kb lim: 10240 exec/s: 15497 rss: 298Mb L: 603/10240 MS: 3 ChangeByte-InsertByte-EraseBytes-
+#15567	REDUCE cov: 1534 ft: 3046 corp: 255/438Kb lim: 10240 exec/s: 15567 rss: 298Mb L: 6994/10240 MS: 5 ManualDict-CMP-InsertByte-PersAutoDict-EraseBytes- DE: "K"-"ANSI_"-"\012\000\000\000"-
+#15582	REDUCE cov: 1534 ft: 3046 corp: 255/438Kb lim: 10240 exec/s: 15582 rss: 298Mb L: 152/10240 MS: 5 CMP-CrossOver-ChangeBit-CopyPart-EraseBytes- DE: "\000\000\000\000\000\000\000@"-
+
+gzip: stdin: invalid compressed data--format violated
+
+gzip: stdin: invalid compressed data--format violated
+
+gzip: stdin: invalid compressed data--format violated
+#15687	REDUCE cov: 1534 ft: 3046 corp: 255/438Kb lim: 10240 exec/s: 15687 rss: 298Mb L: 543/10240 MS: 5 CrossOver-PersAutoDict-InsertRepeatedBytes-EraseBytes-EraseBytes- DE: "\355\253\356\333"-
+#15710	NEW    cov: 1534 ft: 3047 corp: 256/438Kb lim: 10240 exec/s: 15710 rss: 298Mb L: 125/10240 MS: 3 ChangeASCIIInt-ChangeBit-InsertByte-
+#15717	REDUCE cov: 1534 ft: 3047 corp: 256/436Kb lim: 10240 exec/s: 15717 rss: 298Mb L: 2241/10240 MS: 2 InsertRepeatedBytes-EraseBytes-
+#15858	NEW    cov: 1534 ft: 3053 corp: 257/436Kb lim: 10240 exec/s: 15858 rss: 298Mb L: 200/10240 MS: 1 CopyPart-
+	NEW_FUNC[1/3]: 0x5d99ef8827d0 in archive_read_format_cpio_read_header _agent_work/build/./libarchive/libarchive/archive_read_support_format_cpio.c:360
+	NEW_FUNC[2/3]: 0x5d99ef883d70 in header_odc _agent_work/build/./libarchive/libarchive/archive_read_support_format_cpio.c:791
+#15862	NEW    cov: 1558 ft: 3077 corp: 258/437Kb lim: 10240 exec/s: 15862 rss: 298Mb L: 209/10240 MS: 4 CrossOver-ChangeASCIIInt-ChangeBit-CMP- DE: "070727"-
+
+gzip: stdin: invalid compressed data--format violated
+
+gzip: stdin: invalid compressed data--format violated
+
+gzip: stdin: invalid compressed data--format violated
+
+gzip: stdin: invalid compressed data--format violated
+
+gzip: stdin: invalid compressed data--format violated
+#15952	REDUCE cov: 1558 ft: 3077 corp: 258/436Kb lim: 10240 exec/s: 15952 rss: 298Mb L: 2973/10240 MS: 5 CMP-ChangeBit-ChangeBit-ChangeBit-EraseBytes- DE: "\000\000\000\000\000\000\000s"-
+
+gzip: stdin: invalid compressed data--format violated
+
+gzip: stdin: invalid compressed data--format violated
+
+gzip: stdin: invalid compressed data--format violated
+
+gzip: stdin: invalid compressed data--format violated
+#16028	NEW    cov: 1558 ft: 3078 corp: 259/439Kb lim: 10240 exec/s: 16028 rss: 298Mb L: 2821/10240 MS: 1 InsertByte-
+
+gzip: stdin: invalid compressed data--format violated
+#16057	REDUCE cov: 1560 ft: 3083 corp: 260/441Kb lim: 10240 exec/s: 16057 rss: 298Mb L: 2717/10240 MS: 4 ChangeASCIIInt-CMP-ChangeBit-PersAutoDict- DE: "\021\000"-"070727"-
+#16062	REDUCE cov: 1560 ft: 3091 corp: 261/442Kb lim: 10240 exec/s: 16062 rss: 298Mb L: 1144/10240 MS: 5 InsertRepeatedBytes-PersAutoDict-EraseBytes-CopyPart-CopyPart- DE: "#mtree"-
+#16095	REDUCE cov: 1560 ft: 3091 corp: 261/442Kb lim: 10240 exec/s: 16095 rss: 298Mb L: 4475/10240 MS: 3 EraseBytes-PersAutoDict-InsertRepeatedBytes- DE: "gnu_"-
+#16097	REDUCE cov: 1560 ft: 3091 corp: 261/442Kb lim: 10240 exec/s: 16097 rss: 298Mb L: 107/10240 MS: 2 EraseBytes-CopyPart-
+#16136	REDUCE cov: 1560 ft: 3091 corp: 261/435Kb lim: 10240 exec/s: 16136 rss: 298Mb L: 1869/10240 MS: 4 ChangeByte-PersAutoDict-ChangeByte-CrossOver- DE: "\014\000\000\000\000\000\000\000"-
+#16301	REDUCE cov: 1560 ft: 3091 corp: 261/434Kb lim: 10240 exec/s: 16301 rss: 298Mb L: 4955/10240 MS: 5 ChangeBinInt-CMP-ChangeByte-CopyPart-EraseBytes- DE: "Tustar"-
+#16453	REDUCE cov: 1560 ft: 3091 corp: 261/434Kb lim: 10240 exec/s: 16453 rss: 298Mb L: 68/10240 MS: 2 EraseBytes-ManualDict- DE: "ustar  \000"-
+
+gzip: stdin: invalid compressed data--format violated
+
+gzip: stdin: invalid compressed data--format violated
+
+gzip: stdin: invalid compressed data--format violated
+
+gzip: stdin: invalid compressed data--format violated
+
+gzip: stdin: invalid compressed data--format violated
+#16537	REDUCE cov: 1560 ft: 3092 corp: 262/434Kb lim: 10240 exec/s: 16537 rss: 298Mb L: 223/10240 MS: 4 CopyPart-CopyPart-CopyPart-CrossOver-
+#16664	NEW    cov: 1560 ft: 3093 corp: 263/435Kb lim: 10240 exec/s: 16664 rss: 298Mb L: 214/10240 MS: 2 InsertRepeatedBytes-PersAutoDict- DE: "\177ELF"-
+#16741	NEW    cov: 1560 ft: 3095 corp: 264/437Kb lim: 10240 exec/s: 16741 rss: 298Mb L: 2213/10240 MS: 2 PersAutoDict-EraseBytes- DE: "atime="-
+#16817	NEW    cov: 1561 ft: 3096 corp: 265/437Kb lim: 10240 exec/s: 16817 rss: 298Mb L: 38/10240 MS: 1 ChangeByte-
+#16839	NEW    cov: 1570 ft: 3114 corp: 266/437Kb lim: 10240 exec/s: 16839 rss: 298Mb L: 108/10240 MS: 2 PersAutoDict-ManualDict- DE: "\177ELF"-"GNU.sparse.name="-
+#16849	NEW    cov: 1576 ft: 3120 corp: 267/437Kb lim: 10240 exec/s: 16849 rss: 298Mb L: 230/10240 MS: 5 CMP-PersAutoDict-InsertByte-CopyPart-CMP- DE: "\376\377"-"\000\000\000\000\000\000\000@"-"MSCF"-
+#16884	REDUCE cov: 1576 ft: 3120 corp: 267/437Kb lim: 10240 exec/s: 16884 rss: 298Mb L: 9694/10240 MS: 5 ChangeASCIIInt-CopyPart-InsertRepeatedBytes-PersAutoDict-EraseBytes- DE: "\200\000\000\000\000\000\000\000"-
+#16912	REDUCE cov: 1576 ft: 3120 corp: 267/436Kb lim: 10240 exec/s: 16912 rss: 298Mb L: 3455/10240 MS: 3 EraseBytes-CMP-ChangeBinInt- DE: "\352\377\377\377"-
+#17134	NEW    cov: 1578 ft: 3125 corp: 268/436Kb lim: 10240 exec/s: 17134 rss: 298Mb L: 175/10240 MS: 2 ShuffleBytes-CopyPart-
+#17207	REDUCE cov: 1578 ft: 3125 corp: 268/436Kb lim: 10240 exec/s: 17207 rss: 298Mb L: 3006/10240 MS: 3 InsertByte-EraseBytes-InsertRepeatedBytes-
+
+gzip: stdin: invalid compressed data--format violated
+
+gzip: stdin: invalid compressed data--format violated
+
+gzip: stdin: invalid compressed data--format violated
+#17313	NEW    cov: 1578 ft: 3126 corp: 269/437Kb lim: 10240 exec/s: 17313 rss: 298Mb L: 808/10240 MS: 1 EraseBytes-
+#17389	REDUCE cov: 1578 ft: 3126 corp: 269/436Kb lim: 10240 exec/s: 17389 rss: 298Mb L: 91/10240 MS: 1 EraseBytes-
+
+gzip: stdin: invalid compressed data--format violated
+
+gzip: stdin: invalid compressed data--format violated
+
+gzip: stdin: invalid compressed data--format violated
+#17643	REDUCE cov: 1578 ft: 3126 corp: 269/436Kb lim: 10240 exec/s: 17643 rss: 298Mb L: 125/10240 MS: 4 CMP-ManualDict-CMP-EraseBytes- DE: "\377\377\377\377\377\377\377?"-"K"-"\377\377\377\000"-
+#17714	REDUCE cov: 1578 ft: 3126 corp: 269/436Kb lim: 10240 exec/s: 17714 rss: 299Mb L: 150/10240 MS: 1 EraseBytes-
+#17846	REDUCE cov: 1578 ft: 3126 corp: 269/436Kb lim: 10240 exec/s: 17846 rss: 299Mb L: 1113/10240 MS: 2 ChangeBinInt-EraseBytes-
+
+gzip: stdin: invalid compressed data--format violated
+#17931	REDUCE cov: 1578 ft: 3126 corp: 269/435Kb lim: 10240 exec/s: 17931 rss: 299Mb L: 1249/10240 MS: 5 InsertRepeatedBytes-ManualDict-PersAutoDict-InsertRepeatedBytes-EraseBytes- DE: "atime="-"@\000\000\000\000\000\000\000"-
+#18127	NEW    cov: 1585 ft: 3138 corp: 270/435Kb lim: 10240 exec/s: 9063 rss: 299Mb L: 91/10240 MS: 5 PersAutoDict-ChangeBinInt-ShuffleBytes-EraseBytes-CMP- DE: "\001!L634568970"-"070707"-
+#18144	REDUCE cov: 1585 ft: 3138 corp: 270/435Kb lim: 10240 exec/s: 9072 rss: 299Mb L: 4197/10240 MS: 2 EraseBytes-InsertRepeatedBytes-
+#18146	REDUCE cov: 1585 ft: 3138 corp: 270/434Kb lim: 10240 exec/s: 9073 rss: 299Mb L: 9264/10240 MS: 2 ChangeBit-CrossOver-
+#18150	REDUCE cov: 1585 ft: 3138 corp: 270/434Kb lim: 10240 exec/s: 9075 rss: 299Mb L: 106/10240 MS: 4 ManualDict-ChangeByte-InsertByte-EraseBytes- DE: "SCHILY.acl.default="-
+	NEW_FUNC[1/1]: 0x5d99ef86f180 in archive_read_format_cab_read_header _agent_work/build/./libarchive/libarchive/archive_read_support_format_cab.c:1015
+#18258	NEW    cov: 1591 ft: 3148 corp: 271/443Kb lim: 10240 exec/s: 9129 rss: 299Mb L: 9900/10240 MS: 3 CMP-CrossOver-PersAutoDict- DE: "\377\377"-"MSCF"-
+#18284	NEW    cov: 1591 ft: 3161 corp: 272/443Kb lim: 10240 exec/s: 9142 rss: 299Mb L: 35/10240 MS: 1 PersAutoDict- DE: "\000\000\000\000\000\000\000s"-
+#18297	NEW    cov: 1591 ft: 3162 corp: 273/445Kb lim: 10240 exec/s: 9148 rss: 299Mb L: 1551/10240 MS: 3 EraseBytes-ManualDict-InsertByte- DE: "00"-
+#18300	REDUCE cov: 1591 ft: 3162 corp: 273/445Kb lim: 10240 exec/s: 9150 rss: 299Mb L: 1771/10240 MS: 3 InsertRepeatedBytes-InsertRepeatedBytes-EraseBytes-
+#18360	REDUCE cov: 1591 ft: 3162 corp: 273/441Kb lim: 10240 exec/s: 9180 rss: 299Mb L: 5948/10240 MS: 5 ManualDict-InsertRepeatedBytes-ShuffleBytes-EraseBytes-PersAutoDict- DE: "0000755"-"\001\000\360\003"-
+#18384	NEW    cov: 1591 ft: 3163 corp: 274/444Kb lim: 10240 exec/s: 9192 rss: 299Mb L: 3484/10240 MS: 4 ChangeBit-EraseBytes-CrossOver-CopyPart-
+#18407	NEW    cov: 1591 ft: 3164 corp: 275/445Kb lim: 10240 exec/s: 9203 rss: 299Mb L: 177/10240 MS: 3 InsertRepeatedBytes-EraseBytes-ChangeBit-
+#18420	REDUCE cov: 1591 ft: 3164 corp: 275/445Kb lim: 10240 exec/s: 9210 rss: 299Mb L: 543/10240 MS: 3 PersAutoDict-InsertRepeatedBytes-EraseBytes- DE: "ustar  \000"-
+#18421	REDUCE cov: 1591 ft: 3164 corp: 275/445Kb lim: 10240 exec/s: 9210 rss: 299Mb L: 92/10240 MS: 1 EraseBytes-
+#18543	REDUCE cov: 1591 ft: 3164 corp: 275/444Kb lim: 10240 exec/s: 9271 rss: 299Mb L: 1062/10240 MS: 2 ChangeASCIIInt-EraseBytes-
+#18594	REDUCE cov: 1591 ft: 3164 corp: 275/444Kb lim: 10240 exec/s: 9297 rss: 299Mb L: 2446/10240 MS: 1 EraseBytes-
+#18596	NEW    cov: 1591 ft: 3167 corp: 276/446Kb lim: 10240 exec/s: 9298 rss: 299Mb L: 2717/10240 MS: 2 ChangeByte-CrossOver-
+#18682	REDUCE cov: 1591 ft: 3167 corp: 276/446Kb lim: 10240 exec/s: 9341 rss: 299Mb L: 3358/10240 MS: 1 EraseBytes-
+#18729	NEW    cov: 1591 ft: 3168 corp: 277/453Kb lim: 10240 exec/s: 9364 rss: 299Mb L: 6553/10240 MS: 2 ShuffleBytes-InsertByte-
+#18786	REDUCE cov: 1591 ft: 3168 corp: 277/451Kb lim: 10240 exec/s: 9393 rss: 299Mb L: 3450/10240 MS: 2 ChangeBit-EraseBytes-
+
+gzip: stdin: invalid compressed data--format violated
+
+gzip: stdin: invalid compressed data--format violated
+
+gzip: stdin: invalid compressed data--format violated
+#18859	NEW    cov: 1591 ft: 3169 corp: 278/451Kb lim: 10240 exec/s: 9429 rss: 299Mb L: 38/10240 MS: 3 ChangeBit-ShuffleBytes-ManualDict- DE: "gname="-
+#18938	REDUCE cov: 1591 ft: 3169 corp: 278/451Kb lim: 10240 exec/s: 9469 rss: 299Mb L: 343/10240 MS: 4 ChangeByte-ChangeBinInt-ChangeByte-EraseBytes-
+#19105	REDUCE cov: 1591 ft: 3169 corp: 278/451Kb lim: 10240 exec/s: 9552 rss: 299Mb L: 180/10240 MS: 2 PersAutoDict-EraseBytes- DE: "GNU.sparse.realsize="-
+#19145	REDUCE cov: 1591 ft: 3173 corp: 279/451Kb lim: 10240 exec/s: 9572 rss: 299Mb L: 128/10240 MS: 5 EraseBytes-PersAutoDict-CrossOver-ChangeByte-InsertByte- DE: "\377\377\377\377\377\377\377\004"-
+#19174	REDUCE cov: 1591 ft: 3173 corp: 279/451Kb lim: 10240 exec/s: 9587 rss: 299Mb L: 1299/10240 MS: 4 ChangeBit-InsertByte-ManualDict-EraseBytes- DE: "0000644"-
+#19228	REDUCE cov: 1591 ft: 3173 corp: 279/451Kb lim: 10240 exec/s: 9614 rss: 299Mb L: 38/10240 MS: 4 PersAutoDict-ChangeBit-ManualDict-EraseBytes- DE: "\000\000"-"LIBARCHIVE.symlinktype="-
+#19333	NEW    cov: 1591 ft: 3175 corp: 280/451Kb lim: 10240 exec/s: 9666 rss: 299Mb L: 5/10240 MS: 5 PersAutoDict-ChangeBinInt-ShuffleBytes-ChangeBit-EraseBytes- DE: "\012\000\000\000"-
+#19451	REDUCE cov: 1591 ft: 3175 corp: 280/448Kb lim: 10240 exec/s: 9725 rss: 299Mb L: 4006/10240 MS: 3 EraseBytes-ChangeBinInt-InsertByte-
+#19494	REDUCE cov: 1591 ft: 3175 corp: 280/448Kb lim: 10240 exec/s: 9747 rss: 299Mb L: 65/10240 MS: 3 ChangeASCIIInt-CopyPart-EraseBytes-
+	NEW_FUNC[1/1]: 0x5d99ef86b210 in lzma_bidder_init _agent_work/build/./libarchive/libarchive/archive_read_support_filter_xz.c:752
+#19574	REDUCE cov: 1593 ft: 3187 corp: 281/448Kb lim: 10240 exec/s: 9787 rss: 299Mb L: 30/10240 MS: 5 ChangeBinInt-ShuffleBytes-InsertByte-ShuffleBytes-CMP- DE: "\000\000\000\004"-
+#19671	REDUCE cov: 1593 ft: 3187 corp: 281/447Kb lim: 10240 exec/s: 9835 rss: 299Mb L: 1140/10240 MS: 2 ChangeBinInt-EraseBytes-
+#19713	NEW    cov: 1593 ft: 3189 corp: 282/449Kb lim: 10240 exec/s: 9856 rss: 299Mb L: 2128/10240 MS: 2 ChangeBit-EraseBytes-
+#19782	REDUCE cov: 1593 ft: 3189 corp: 282/446Kb lim: 10240 exec/s: 9891 rss: 299Mb L: 6204/10240 MS: 4 ChangeByte-EraseBytes-ChangeASCIIInt-InsertByte-
+#19789	REDUCE cov: 1593 ft: 3189 corp: 282/444Kb lim: 10240 exec/s: 9894 rss: 299Mb L: 1919/10240 MS: 2 ShuffleBytes-EraseBytes-
+
+gzip: stdin: invalid compressed data--format violated
+#19890	NEW    cov: 1593 ft: 3190 corp: 283/444Kb lim: 10240 exec/s: 9945 rss: 299Mb L: 3/10240 MS: 1 EraseBytes-
+#20000	DONE   cov: 1593 ft: 3190 corp: 283/444Kb lim: 10240 exec/s: 10000 rss: 299Mb
+###### Recommended dictionary. ######
+"\305\260\336\000" # Uses: 34
+"\377\377\377\377\377\377\377?" # Uses: 21
+"\001!L\030" # Uses: 24
+"\012\000\000\000" # Uses: 22
+"\003\000" # Uses: 23
+"\010\000\000\000" # Uses: 18
+"0ust" # Uses: 25
+"\377\377\377\000" # Uses: 39
+"\001\000\000\000\000\000\000\200" # Uses: 25
+"CP932" # Uses: 24
+"\377\377\377\377\377\377\377\007" # Uses: 22
+"\211LZO\000\015\012\032\012" # Uses: 24
+"BZh" # Uses: 19
+"s\000\000\000\000\000\000\000" # Uses: 25
+"\014\000\000\000\000\000\000\000" # Uses: 23
+"LZIP" # Uses: 19
+"\001\000\000\000\000\000\000@" # Uses: 14
+"WARC/" # Uses: 21
+"\376/\265(" # Uses: 12
+"070701" # Uses: 32
+"\001\000\360\003" # Uses: 21
+"?\000\000\000\000\000\000\000" # Uses: 13
+"\036\000\000\000\000\000\000\000" # Uses: 18
+"\177ELF" # Uses: 30
+"\377\007" # Uses: 17
+"\001\010" # Uses: 16
+"gnu_" # Uses: 19
+"\000\000\000\000" # Uses: 16
+"begin " # Uses: 12
+"\355\253\356\333" # Uses: 16
+"\037\213\010" # Uses: 15
+"A\000\000\000\000\000\000\000" # Uses: 12
+"\000\000\000\000\000\000\000@" # Uses: 16
+"\001\000\000\000\000\000\000\021" # Uses: 13
+"PK\005\006" # Uses: 9
+"\000\000\000\000\000\000\000\033" # Uses: 7
+"LRZI" # Uses: 13
+"#mtree" # Uses: 10
+"l\000\000\000\000\000\000\000" # Uses: 14
+"ANSI_" # Uses: 14
+"zip" # Uses: 12
+"\001\000\000\000\000\000\000\000" # Uses: 4
+"\000\000" # Uses: 10
+"\001\000\000\000\000\000\000\022" # Uses: 5
+"\005\000" # Uses: 9
+"\200\000\000\000\000\000\000\000" # Uses: 10
+"ANSI" # Uses: 6
+"\377\377\377\377\377\377\377\004" # Uses: 4
+"Rar!\032\007\000" # Uses: 8
+"\001!L634568970" # Uses: 6
+"@\000\000\000\000\000\000\000" # Uses: 3
+"\000\000\000\004" # Uses: 7
+"070727" # Uses: 4
+"\000\000\000\000\000\000\000s" # Uses: 2
+"\021\000" # Uses: 2
+"Tustar" # Uses: 2
+"\376\377" # Uses: 0
+"MSCF" # Uses: 3
+"\352\377\377\377" # Uses: 4
+"070707" # Uses: 2
+"\377\377" # Uses: 2
+###### End of recommended dictionary. ######
+Done 20000 runs in 2 second(s)
